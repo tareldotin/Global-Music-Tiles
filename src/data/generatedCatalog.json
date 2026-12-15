@@ -1,0 +1,426 @@
+[
+  {
+    "id": "tokyo-neon-skyline",
+    "title": "Tokyo Neon Skyline",
+    "artist": "Aether Studio JP",
+    "country": "Japan",
+    "countryCode": "JP",
+    "region": "east-asia",
+    "language": "Japanese",
+    "genre": "Cyber Synthwave",
+    "bpm": 128,
+    "durationSec": 36.5,
+    "coverGradient": [
+      "#00F0FF",
+      "#2563EB"
+    ],
+    "accentColor": "#00F0FF",
+    "audioUrl": "/assets/audio/tokyo-neon-skyline.wav",
+    "previewStartSec": 4,
+    "licenseType": "Original",
+    "attributionText": "Original synthesized arrangement (Cyber Synthwave) created for Global Music Tiles starter pack. 100% cleared for offline & web play.",
+    "tags": [
+      "synthwave",
+      "tokyo",
+      "pentatonic",
+      "arcade"
+    ],
+    "difficulties": {
+      "easy": {
+        "level": 2,
+        "noteCount": 60,
+        "scrollSpeed": 0.52,
+        "chartUrl": "/assets/charts/tokyo-neon-skyline/easy.json"
+      },
+      "normal": {
+        "level": 4,
+        "noteCount": 108,
+        "scrollSpeed": 0.66,
+        "chartUrl": "/assets/charts/tokyo-neon-skyline/normal.json"
+      },
+      "hard": {
+        "level": 7,
+        "noteCount": 188,
+        "scrollSpeed": 0.82,
+        "chartUrl": "/assets/charts/tokyo-neon-skyline/hard.json"
+      },
+      "expert": {
+        "level": 9,
+        "noteCount": 252,
+        "scrollSpeed": 0.98,
+        "chartUrl": "/assets/charts/tokyo-neon-skyline/expert.json"
+      }
+    }
+  },
+  {
+    "id": "mumbai-midnight-pulse",
+    "title": "Mumbai Midnight Pulse",
+    "artist": "Raga Circuit",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "south-asia",
+    "language": "Hindi",
+    "genre": "Raga Electronic Fusion",
+    "bpm": 118,
+    "durationSec": 35.2,
+    "coverGradient": [
+      "#FF9900",
+      "#FF2EF5"
+    ],
+    "accentColor": "#FFB800",
+    "audioUrl": "/assets/audio/mumbai-midnight-pulse.wav",
+    "previewStartSec": 4,
+    "licenseType": "Original",
+    "attributionText": "Original synthesized arrangement (Raga Electronic Fusion) created for Global Music Tiles starter pack. 100% cleared for offline & web play.",
+    "tags": [
+      "raga",
+      "fusion",
+      "tabla",
+      "bollywood-beat"
+    ],
+    "difficulties": {
+      "easy": {
+        "level": 2,
+        "noteCount": 52,
+        "scrollSpeed": 0.52,
+        "chartUrl": "/assets/charts/mumbai-midnight-pulse/easy.json"
+      },
+      "normal": {
+        "level": 4,
+        "noteCount": 96,
+        "scrollSpeed": 0.66,
+        "chartUrl": "/assets/charts/mumbai-midnight-pulse/normal.json"
+      },
+      "hard": {
+        "level": 7,
+        "noteCount": 162,
+        "scrollSpeed": 0.82,
+        "chartUrl": "/assets/charts/mumbai-midnight-pulse/hard.json"
+      },
+      "expert": {
+        "level": 9,
+        "noteCount": 214,
+        "scrollSpeed": 0.98,
+        "chartUrl": "/assets/charts/mumbai-midnight-pulse/expert.json"
+      }
+    }
+  },
+  {
+    "id": "rio-cyber-carnival",
+    "title": "Rio Cyber Carnival",
+    "artist": "Solstice Samba Lab",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "region": "latin-america",
+    "language": "Portuguese",
+    "genre": "Electro Bossa",
+    "bpm": 124,
+    "durationSec": 37.5,
+    "coverGradient": [
+      "#10B981",
+      "#00F0FF"
+    ],
+    "accentColor": "#10F5A0",
+    "audioUrl": "/assets/audio/rio-cyber-carnival.wav",
+    "previewStartSec": 4,
+    "licenseType": "Original",
+    "attributionText": "Original synthesized arrangement (Electro Bossa) created for Global Music Tiles starter pack. 100% cleared for offline & web play.",
+    "tags": [
+      "samba",
+      "bossa",
+      "carnival",
+      "latin"
+    ],
+    "difficulties": {
+      "easy": {
+        "level": 2,
+        "noteCount": 60,
+        "scrollSpeed": 0.52,
+        "chartUrl": "/assets/charts/rio-cyber-carnival/easy.json"
+      },
+      "normal": {
+        "level": 4,
+        "noteCount": 108,
+        "scrollSpeed": 0.66,
+        "chartUrl": "/assets/charts/rio-cyber-carnival/normal.json"
+      },
+      "hard": {
+        "level": 7,
+        "noteCount": 190,
+        "scrollSpeed": 0.82,
+        "chartUrl": "/assets/charts/rio-cyber-carnival/hard.json"
+      },
+      "expert": {
+        "level": 9,
+        "noteCount": 250,
+        "scrollSpeed": 0.98,
+        "chartUrl": "/assets/charts/rio-cyber-carnival/expert.json"
+      }
+    }
+  },
+  {
+    "id": "seoul-starlight-drop",
+    "title": "Seoul Starlight Drop",
+    "artist": "K-Nova Collective",
+    "country": "South Korea",
+    "countryCode": "KR",
+    "region": "east-asia",
+    "language": "Korean",
+    "genre": "K-Future Bass",
+    "bpm": 134,
+    "durationSec": 38.5,
+    "coverGradient": [
+      "#FF2EF5",
+      "#8B5CF6"
+    ],
+    "accentColor": "#FF2EF5",
+    "audioUrl": "/assets/audio/seoul-starlight-drop.wav",
+    "previewStartSec": 4,
+    "licenseType": "Original",
+    "attributionText": "Original synthesized arrangement (K-Future Bass) created for Global Music Tiles starter pack. 100% cleared for offline & web play.",
+    "tags": [
+      "kpop-beat",
+      "future-bass",
+      "energetic",
+      "seoul"
+    ],
+    "difficulties": {
+      "easy": {
+        "level": 3,
+        "noteCount": 68,
+        "scrollSpeed": 0.52,
+        "chartUrl": "/assets/charts/seoul-starlight-drop/easy.json"
+      },
+      "normal": {
+        "level": 5,
+        "noteCount": 120,
+        "scrollSpeed": 0.66,
+        "chartUrl": "/assets/charts/seoul-starlight-drop/normal.json"
+      },
+      "hard": {
+        "level": 8,
+        "noteCount": 212,
+        "scrollSpeed": 0.82,
+        "chartUrl": "/assets/charts/seoul-starlight-drop/hard.json"
+      },
+      "expert": {
+        "level": 10,
+        "noteCount": 286,
+        "scrollSpeed": 0.98,
+        "chartUrl": "/assets/charts/seoul-starlight-drop/expert.json"
+      }
+    }
+  },
+  {
+    "id": "lagos-solar-rhythm",
+    "title": "Lagos Solar Rhythm",
+    "artist": "AfroPulse Digital",
+    "country": "Nigeria",
+    "countryCode": "NG",
+    "region": "africa",
+    "language": "Yoruba",
+    "genre": "Afro-Electronic",
+    "bpm": 114,
+    "durationSec": 36.4,
+    "coverGradient": [
+      "#F59E0B",
+      "#EF4444"
+    ],
+    "accentColor": "#FF8A00",
+    "audioUrl": "/assets/audio/lagos-solar-rhythm.wav",
+    "previewStartSec": 4,
+    "licenseType": "Original",
+    "attributionText": "Original synthesized arrangement (Afro-Electronic) created for Global Music Tiles starter pack. 100% cleared for offline & web play.",
+    "tags": [
+      "afrobeats",
+      "groove",
+      "percussion",
+      "solar"
+    ],
+    "difficulties": {
+      "easy": {
+        "level": 2,
+        "noteCount": 52,
+        "scrollSpeed": 0.52,
+        "chartUrl": "/assets/charts/lagos-solar-rhythm/easy.json"
+      },
+      "normal": {
+        "level": 4,
+        "noteCount": 96,
+        "scrollSpeed": 0.66,
+        "chartUrl": "/assets/charts/lagos-solar-rhythm/normal.json"
+      },
+      "hard": {
+        "level": 7,
+        "noteCount": 163,
+        "scrollSpeed": 0.82,
+        "chartUrl": "/assets/charts/lagos-solar-rhythm/hard.json"
+      },
+      "expert": {
+        "level": 9,
+        "noteCount": 216,
+        "scrollSpeed": 0.98,
+        "chartUrl": "/assets/charts/lagos-solar-rhythm/expert.json"
+      }
+    }
+  },
+  {
+    "id": "berlin-quantum-pulse",
+    "title": "Berlin Quantum Pulse",
+    "artist": "Klangwerk 303",
+    "country": "Germany",
+    "countryCode": "DE",
+    "region": "europe",
+    "language": "German",
+    "genre": "Melodic Electro",
+    "bpm": 132,
+    "durationSec": 39.1,
+    "coverGradient": [
+      "#06B6D4",
+      "#6366F1"
+    ],
+    "accentColor": "#38BDF8",
+    "audioUrl": "/assets/audio/berlin-quantum-pulse.wav",
+    "previewStartSec": 4,
+    "licenseType": "Original",
+    "attributionText": "Original synthesized arrangement (Melodic Electro) created for Global Music Tiles starter pack. 100% cleared for offline & web play.",
+    "tags": [
+      "techno",
+      "electro",
+      "arpeggio",
+      "berlin"
+    ],
+    "difficulties": {
+      "easy": {
+        "level": 3,
+        "noteCount": 68,
+        "scrollSpeed": 0.52,
+        "chartUrl": "/assets/charts/berlin-quantum-pulse/easy.json"
+      },
+      "normal": {
+        "level": 5,
+        "noteCount": 120,
+        "scrollSpeed": 0.66,
+        "chartUrl": "/assets/charts/berlin-quantum-pulse/normal.json"
+      },
+      "hard": {
+        "level": 8,
+        "noteCount": 213,
+        "scrollSpeed": 0.82,
+        "chartUrl": "/assets/charts/berlin-quantum-pulse/hard.json"
+      },
+      "expert": {
+        "level": 10,
+        "noteCount": 286,
+        "scrollSpeed": 0.98,
+        "chartUrl": "/assets/charts/berlin-quantum-pulse/expert.json"
+      }
+    }
+  },
+  {
+    "id": "new-york-velvet-keys",
+    "title": "New York Velvet Keys",
+    "artist": "Hudson Neon Trio",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "north-america",
+    "language": "English",
+    "genre": "Neo-Soul Synth Keys",
+    "bpm": 106,
+    "durationSec": 38.9,
+    "coverGradient": [
+      "#8B5CF6",
+      "#EC4899"
+    ],
+    "accentColor": "#C084FC",
+    "audioUrl": "/assets/audio/new-york-velvet-keys.wav",
+    "previewStartSec": 4,
+    "licenseType": "Original",
+    "attributionText": "Original synthesized arrangement (Neo-Soul Synth Keys) created for Global Music Tiles starter pack. 100% cleared for offline & web play.",
+    "tags": [
+      "jazz",
+      "piano",
+      "chill",
+      "groove"
+    ],
+    "difficulties": {
+      "easy": {
+        "level": 2,
+        "noteCount": 52,
+        "scrollSpeed": 0.52,
+        "chartUrl": "/assets/charts/new-york-velvet-keys/easy.json"
+      },
+      "normal": {
+        "level": 4,
+        "noteCount": 96,
+        "scrollSpeed": 0.66,
+        "chartUrl": "/assets/charts/new-york-velvet-keys/normal.json"
+      },
+      "hard": {
+        "level": 7,
+        "noteCount": 165,
+        "scrollSpeed": 0.82,
+        "chartUrl": "/assets/charts/new-york-velvet-keys/hard.json"
+      },
+      "expert": {
+        "level": 9,
+        "noteCount": 215,
+        "scrollSpeed": 0.98,
+        "chartUrl": "/assets/charts/new-york-velvet-keys/expert.json"
+      }
+    }
+  },
+  {
+    "id": "vienna-moonrise-remix",
+    "title": "Vienna Moonrise Remix",
+    "artist": "Symphonic Grid",
+    "country": "Austria",
+    "countryCode": "AT",
+    "region": "europe",
+    "language": "Instrumental",
+    "genre": "Classical Piano-Synth",
+    "bpm": 138,
+    "durationSec": 37.5,
+    "coverGradient": [
+      "#FFB800",
+      "#00F0FF"
+    ],
+    "accentColor": "#FACC15",
+    "audioUrl": "/assets/audio/vienna-moonrise-remix.wav",
+    "previewStartSec": 4,
+    "licenseType": "Original",
+    "attributionText": "Original synthesized arrangement (Classical Piano-Synth) created for Global Music Tiles starter pack. 100% cleared for offline & web play.",
+    "tags": [
+      "classical",
+      "piano",
+      "remix",
+      "fast"
+    ],
+    "difficulties": {
+      "easy": {
+        "level": 3,
+        "noteCount": 68,
+        "scrollSpeed": 0.52,
+        "chartUrl": "/assets/charts/vienna-moonrise-remix/easy.json"
+      },
+      "normal": {
+        "level": 5,
+        "noteCount": 120,
+        "scrollSpeed": 0.66,
+        "chartUrl": "/assets/charts/vienna-moonrise-remix/normal.json"
+      },
+      "hard": {
+        "level": 8,
+        "noteCount": 213,
+        "scrollSpeed": 0.82,
+        "chartUrl": "/assets/charts/vienna-moonrise-remix/hard.json"
+      },
+      "expert": {
+        "level": 10,
+        "noteCount": 287,
+        "scrollSpeed": 0.98,
+        "chartUrl": "/assets/charts/vienna-moonrise-remix/expert.json"
+      }
+    }
+  }
+]

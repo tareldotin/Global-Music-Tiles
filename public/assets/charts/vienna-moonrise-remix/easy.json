@@ -1,0 +1,424 @@
+{
+  "version": 1,
+  "songId": "vienna-moonrise-remix",
+  "difficulty": "easy",
+  "bpm": 138,
+  "scrollRate": 0.52,
+  "notes": [
+    {
+      "id": "vienna-moonrise-remix-easy-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-1",
+      "timeMs": 2370,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-2",
+      "timeMs": 3239,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-3",
+      "timeMs": 4109,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-4",
+      "timeMs": 4978,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-5",
+      "timeMs": 5848,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-6",
+      "timeMs": 6717,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-7",
+      "timeMs": 7587,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-8",
+      "timeMs": 8457,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-9",
+      "timeMs": 8891,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-10",
+      "timeMs": 9326,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-11",
+      "timeMs": 9761,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-12",
+      "timeMs": 10196,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-13",
+      "timeMs": 10630,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-14",
+      "timeMs": 11065,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-15",
+      "timeMs": 11500,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-16",
+      "timeMs": 11935,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-17",
+      "timeMs": 12370,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-18",
+      "timeMs": 12804,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-19",
+      "timeMs": 13239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-20",
+      "timeMs": 13674,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-21",
+      "timeMs": 14109,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-22",
+      "timeMs": 14543,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-23",
+      "timeMs": 14978,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-24",
+      "timeMs": 15413,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-25",
+      "timeMs": 15848,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-26",
+      "timeMs": 16283,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-27",
+      "timeMs": 16717,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-28",
+      "timeMs": 17152,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-29",
+      "timeMs": 17587,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-30",
+      "timeMs": 18022,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-31",
+      "timeMs": 18457,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-32",
+      "timeMs": 18891,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-33",
+      "timeMs": 19326,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-34",
+      "timeMs": 19761,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-35",
+      "timeMs": 20196,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-36",
+      "timeMs": 20630,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-37",
+      "timeMs": 21065,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-38",
+      "timeMs": 21500,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-39",
+      "timeMs": 21935,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-40",
+      "timeMs": 22370,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-41",
+      "timeMs": 23239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-42",
+      "timeMs": 24109,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-43",
+      "timeMs": 24978,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-44",
+      "timeMs": 25848,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-45",
+      "timeMs": 26283,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-46",
+      "timeMs": 26717,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-47",
+      "timeMs": 27152,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-48",
+      "timeMs": 27587,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-49",
+      "timeMs": 28022,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-50",
+      "timeMs": 28457,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-51",
+      "timeMs": 28891,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-52",
+      "timeMs": 29326,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-53",
+      "timeMs": 29761,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-54",
+      "timeMs": 30196,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-55",
+      "timeMs": 30630,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-56",
+      "timeMs": 31065,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-57",
+      "timeMs": 31500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-58",
+      "timeMs": 31935,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-59",
+      "timeMs": 32370,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-60",
+      "timeMs": 32804,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-61",
+      "timeMs": 33239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-62",
+      "timeMs": 33674,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-63",
+      "timeMs": 34109,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-64",
+      "timeMs": 34543,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-65",
+      "timeMs": 34978,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-66",
+      "timeMs": 35413,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-easy-67",
+      "timeMs": 35848,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    }
+  ]
+}

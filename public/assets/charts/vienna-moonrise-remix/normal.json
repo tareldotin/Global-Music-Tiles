@@ -1,0 +1,739 @@
+{
+  "version": 1,
+  "songId": "vienna-moonrise-remix",
+  "difficulty": "normal",
+  "bpm": 138,
+  "scrollRate": 0.66,
+  "notes": [
+    {
+      "id": "vienna-moonrise-remix-normal-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-1",
+      "timeMs": 1935,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-2",
+      "timeMs": 2370,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-3",
+      "timeMs": 2804,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-4",
+      "timeMs": 3239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-5",
+      "timeMs": 3457,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-6",
+      "timeMs": 3674,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-7",
+      "timeMs": 3891,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-8",
+      "timeMs": 4109,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-9",
+      "timeMs": 4326,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-10",
+      "timeMs": 4543,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-11",
+      "timeMs": 4761,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-12",
+      "timeMs": 4978,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-13",
+      "timeMs": 5413,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-14",
+      "timeMs": 5848,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-15",
+      "timeMs": 6283,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-16",
+      "timeMs": 6717,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-17",
+      "timeMs": 6935,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-18",
+      "timeMs": 7152,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-19",
+      "timeMs": 7370,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-20",
+      "timeMs": 7587,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-21",
+      "timeMs": 7804,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-22",
+      "timeMs": 8022,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-23",
+      "timeMs": 8239,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-24",
+      "timeMs": 8457,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-25",
+      "timeMs": 8891,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-26",
+      "timeMs": 9326,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-27",
+      "timeMs": 9761,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-28",
+      "timeMs": 10196,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-29",
+      "timeMs": 10413,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-30",
+      "timeMs": 10630,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-31",
+      "timeMs": 10848,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-32",
+      "timeMs": 11065,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-33",
+      "timeMs": 11283,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-34",
+      "timeMs": 11500,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-35",
+      "timeMs": 11717,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-36",
+      "timeMs": 11935,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-37",
+      "timeMs": 12370,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-38",
+      "timeMs": 12804,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-39",
+      "timeMs": 13239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-40",
+      "timeMs": 13674,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-41",
+      "timeMs": 13891,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-42",
+      "timeMs": 14109,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-43",
+      "timeMs": 14326,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-44",
+      "timeMs": 14543,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-45",
+      "timeMs": 14761,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-46",
+      "timeMs": 14978,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-47",
+      "timeMs": 15196,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-48",
+      "timeMs": 15413,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-49",
+      "timeMs": 15848,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-50",
+      "timeMs": 16283,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-51",
+      "timeMs": 16717,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-52",
+      "timeMs": 17152,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-53",
+      "timeMs": 17370,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-54",
+      "timeMs": 17587,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-55",
+      "timeMs": 17804,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-56",
+      "timeMs": 18022,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-57",
+      "timeMs": 18239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-58",
+      "timeMs": 18457,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-59",
+      "timeMs": 18674,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-60",
+      "timeMs": 18891,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-61",
+      "timeMs": 19326,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-62",
+      "timeMs": 19761,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-63",
+      "timeMs": 20196,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-64",
+      "timeMs": 20630,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-65",
+      "timeMs": 20848,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-66",
+      "timeMs": 21065,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-67",
+      "timeMs": 21283,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-68",
+      "timeMs": 21500,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-69",
+      "timeMs": 21717,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-70",
+      "timeMs": 21935,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-71",
+      "timeMs": 22152,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-72",
+      "timeMs": 22370,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-73",
+      "timeMs": 22804,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-74",
+      "timeMs": 23239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-75",
+      "timeMs": 23674,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-76",
+      "timeMs": 24109,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-77",
+      "timeMs": 24326,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-78",
+      "timeMs": 24543,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-79",
+      "timeMs": 24761,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-80",
+      "timeMs": 24978,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-81",
+      "timeMs": 25196,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-82",
+      "timeMs": 25413,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-83",
+      "timeMs": 25630,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-84",
+      "timeMs": 25848,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-85",
+      "timeMs": 26283,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-86",
+      "timeMs": 26717,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-87",
+      "timeMs": 27152,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-88",
+      "timeMs": 27587,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-89",
+      "timeMs": 27804,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-90",
+      "timeMs": 28022,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-91",
+      "timeMs": 28239,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-92",
+      "timeMs": 28457,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-93",
+      "timeMs": 28674,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-94",
+      "timeMs": 28891,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-95",
+      "timeMs": 29109,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-96",
+      "timeMs": 29326,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-97",
+      "timeMs": 29761,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-98",
+      "timeMs": 30196,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-99",
+      "timeMs": 30630,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-100",
+      "timeMs": 31065,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-101",
+      "timeMs": 31283,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-102",
+      "timeMs": 31500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-103",
+      "timeMs": 31717,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-104",
+      "timeMs": 31935,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-105",
+      "timeMs": 32152,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-106",
+      "timeMs": 32370,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-107",
+      "timeMs": 32587,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-108",
+      "timeMs": 32804,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-109",
+      "timeMs": 33239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-110",
+      "timeMs": 33674,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-111",
+      "timeMs": 34109,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-112",
+      "timeMs": 34543,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-113",
+      "timeMs": 34761,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-114",
+      "timeMs": 34978,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-115",
+      "timeMs": 35196,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-116",
+      "timeMs": 35413,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-117",
+      "timeMs": 35630,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-118",
+      "timeMs": 35848,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-normal-119",
+      "timeMs": 36065,
+      "lane": 0,
+      "type": "tap"
+    }
+  ]
+}

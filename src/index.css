@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Orbitron", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --bg-void: #060714;
+  --bg-deep: #0b0e24;
+  --neon-cyan: #00f0ff;
+  --neon-magenta: #ff2ef5;
+  --neon-violet: #8b5cf6;
+  --neon-gold: #ffb800;
+  --neon-crimson: #ff3366;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-void);
+  font-family: var(--font-sans);
+  overscroll-behavior: none;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.neon-bg-grid {
+  background-color: #060714;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(0, 240, 255, 0.14), transparent 36%),
+    radial-gradient(circle at 82% 18%, rgba(255, 46, 245, 0.14), transparent 38%),
+    radial-gradient(circle at 50% 90%, rgba(139, 92, 246, 0.16), transparent 45%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+}
+
+.glass-panel {
+  background: linear-gradient(145deg, rgba(16, 21, 48, 0.82), rgba(9, 12, 30, 0.88));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+}
+
+.neon-border-cyan {
+  border-color: rgba(0, 240, 255, 0.45);
+  box-shadow: 0 0 22px rgba(0, 240, 255, 0.16);
+}
+
+.neon-border-magenta {
+  border-color: rgba(255, 46, 245, 0.45);
+  box-shadow: 0 0 22px rgba(255, 46, 245, 0.16);
+}
+
+.game-canvas-surface {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.safe-pb {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+.safe-pt {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse,
+  .animate-bounce {
+    animation: none !important;
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 240, 255, 0.3);
+  border-radius: 9999px;
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07091B" />
+      <stop offset="100%" stop-color="#140D33" />
+    </linearGradient>
+    <linearGradient id="cyanNeon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="magentaNeon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF2EF5" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="16" y="16" width="480" height="480" rx="96" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="4" />
+  <circle cx="256" cy="240" r="144" stroke="#00F0FF" stroke-opacity="0.28" stroke-width="5" />
+  <ellipse cx="256" cy="240" rx="74" ry="144" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="4" />
+  <line x1="112" y1="240" x2="400" y2="240" stroke="#00F0FF" stroke-opacity="0.25" stroke-width="4" />
+  <rect x="132" y="128" width="46" height="128" rx="14" fill="url(#cyanNeon)" />
+  <rect x="196" y="188" width="46" height="156" rx="14" fill="url(#magentaNeon)" />
+  <rect x="268" y="108" width="46" height="148" rx="14" fill="url(#magentaNeon)" />
+  <rect x="332" y="176" width="46" height="136" rx="14" fill="url(#cyanNeon)" />
+  <rect x="92" y="366" width="328" height="12" rx="6" fill="#00F0FF" fill-opacity="0.85" />
+</svg>

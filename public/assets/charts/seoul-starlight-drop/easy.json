@@ -1,0 +1,424 @@
+{
+  "version": 1,
+  "songId": "seoul-starlight-drop",
+  "difficulty": "easy",
+  "bpm": 134,
+  "scrollRate": 0.52,
+  "notes": [
+    {
+      "id": "seoul-starlight-drop-easy-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-1",
+      "timeMs": 2396,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-2",
+      "timeMs": 3291,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-3",
+      "timeMs": 4187,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-4",
+      "timeMs": 5082,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-5",
+      "timeMs": 5978,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-6",
+      "timeMs": 6873,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-7",
+      "timeMs": 7769,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-8",
+      "timeMs": 8664,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-9",
+      "timeMs": 9112,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-10",
+      "timeMs": 9560,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-11",
+      "timeMs": 10007,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-12",
+      "timeMs": 10455,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-13",
+      "timeMs": 10903,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-14",
+      "timeMs": 11351,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-15",
+      "timeMs": 11799,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-easy-16",
+      "timeMs": 12246,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-17",
+      "timeMs": 12694,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-18",
+      "timeMs": 13142,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-19",
+      "timeMs": 13590,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-20",
+      "timeMs": 14037,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-21",
+      "timeMs": 14485,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-22",
+      "timeMs": 14933,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-23",
+      "timeMs": 15381,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-easy-24",
+      "timeMs": 15828,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-25",
+      "timeMs": 16276,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-26",
+      "timeMs": 16724,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-27",
+      "timeMs": 17172,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-28",
+      "timeMs": 17619,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-29",
+      "timeMs": 18067,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-30",
+      "timeMs": 18515,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-31",
+      "timeMs": 18963,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-easy-32",
+      "timeMs": 19410,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-33",
+      "timeMs": 19858,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-34",
+      "timeMs": 20306,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-35",
+      "timeMs": 20754,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-36",
+      "timeMs": 21201,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-37",
+      "timeMs": 21649,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-38",
+      "timeMs": 22097,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-39",
+      "timeMs": 22545,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-easy-40",
+      "timeMs": 22993,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-41",
+      "timeMs": 23888,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-42",
+      "timeMs": 24784,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-43",
+      "timeMs": 25679,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-44",
+      "timeMs": 26575,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-45",
+      "timeMs": 27022,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-46",
+      "timeMs": 27470,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-47",
+      "timeMs": 27918,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-48",
+      "timeMs": 28366,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-49",
+      "timeMs": 28813,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-50",
+      "timeMs": 29261,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-51",
+      "timeMs": 29709,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-easy-52",
+      "timeMs": 30157,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-53",
+      "timeMs": 30604,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-54",
+      "timeMs": 31052,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-55",
+      "timeMs": 31500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-56",
+      "timeMs": 31948,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-57",
+      "timeMs": 32396,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-58",
+      "timeMs": 32843,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-59",
+      "timeMs": 33291,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-easy-60",
+      "timeMs": 33739,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-61",
+      "timeMs": 34187,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-62",
+      "timeMs": 34634,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-63",
+      "timeMs": 35082,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-64",
+      "timeMs": 35530,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-65",
+      "timeMs": 35978,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-66",
+      "timeMs": 36425,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-easy-67",
+      "timeMs": 36873,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 392
+    }
+  ]
+}

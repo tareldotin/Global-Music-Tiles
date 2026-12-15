@@ -1,0 +1,593 @@
+{
+  "version": 1,
+  "songId": "lagos-solar-rhythm",
+  "difficulty": "normal",
+  "bpm": 114,
+  "scrollRate": 0.66,
+  "notes": [
+    {
+      "id": "lagos-solar-rhythm-normal-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-1",
+      "timeMs": 2026,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-2",
+      "timeMs": 2553,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-3",
+      "timeMs": 3079,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-4",
+      "timeMs": 3605,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-5",
+      "timeMs": 3868,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-6",
+      "timeMs": 4132,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-7",
+      "timeMs": 4395,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-8",
+      "timeMs": 4658,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-9",
+      "timeMs": 4921,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-10",
+      "timeMs": 5184,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-11",
+      "timeMs": 5447,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-12",
+      "timeMs": 5711,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-13",
+      "timeMs": 6237,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-14",
+      "timeMs": 6763,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-15",
+      "timeMs": 7289,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-16",
+      "timeMs": 7816,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-17",
+      "timeMs": 8079,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-18",
+      "timeMs": 8342,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-19",
+      "timeMs": 8605,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-20",
+      "timeMs": 8868,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-21",
+      "timeMs": 9132,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-22",
+      "timeMs": 9395,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-23",
+      "timeMs": 9658,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-24",
+      "timeMs": 9921,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-25",
+      "timeMs": 10447,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-26",
+      "timeMs": 10974,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-27",
+      "timeMs": 11500,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-28",
+      "timeMs": 12026,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-29",
+      "timeMs": 12289,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-30",
+      "timeMs": 12553,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-31",
+      "timeMs": 12816,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-32",
+      "timeMs": 13079,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-33",
+      "timeMs": 13342,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-34",
+      "timeMs": 13605,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-35",
+      "timeMs": 13868,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-36",
+      "timeMs": 14132,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-37",
+      "timeMs": 14658,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-38",
+      "timeMs": 15184,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-39",
+      "timeMs": 15711,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-40",
+      "timeMs": 16237,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-41",
+      "timeMs": 16500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-42",
+      "timeMs": 16763,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-43",
+      "timeMs": 17026,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-44",
+      "timeMs": 17289,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-45",
+      "timeMs": 17553,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-46",
+      "timeMs": 17816,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-47",
+      "timeMs": 18079,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-48",
+      "timeMs": 18342,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-49",
+      "timeMs": 18868,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-50",
+      "timeMs": 19395,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-51",
+      "timeMs": 19921,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-52",
+      "timeMs": 20447,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-53",
+      "timeMs": 20711,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-54",
+      "timeMs": 20974,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-55",
+      "timeMs": 21237,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-56",
+      "timeMs": 21500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-57",
+      "timeMs": 21763,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-58",
+      "timeMs": 22026,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-59",
+      "timeMs": 22289,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-60",
+      "timeMs": 22553,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-61",
+      "timeMs": 23079,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-62",
+      "timeMs": 23605,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-63",
+      "timeMs": 24132,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-64",
+      "timeMs": 24658,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-65",
+      "timeMs": 24921,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-66",
+      "timeMs": 25184,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-67",
+      "timeMs": 25447,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-68",
+      "timeMs": 25711,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-69",
+      "timeMs": 25974,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-70",
+      "timeMs": 26237,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-71",
+      "timeMs": 26500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-72",
+      "timeMs": 26763,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-73",
+      "timeMs": 27289,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-74",
+      "timeMs": 27816,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-75",
+      "timeMs": 28342,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-76",
+      "timeMs": 28868,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-77",
+      "timeMs": 29132,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-78",
+      "timeMs": 29395,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-79",
+      "timeMs": 29658,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-80",
+      "timeMs": 29921,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-81",
+      "timeMs": 30184,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-82",
+      "timeMs": 30447,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-83",
+      "timeMs": 30711,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-84",
+      "timeMs": 30974,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-85",
+      "timeMs": 31500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-86",
+      "timeMs": 32026,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-87",
+      "timeMs": 32553,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-88",
+      "timeMs": 33079,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-89",
+      "timeMs": 33342,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-90",
+      "timeMs": 33605,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-91",
+      "timeMs": 33868,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-92",
+      "timeMs": 34132,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-93",
+      "timeMs": 34395,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-94",
+      "timeMs": 34658,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-normal-95",
+      "timeMs": 34921,
+      "lane": 2,
+      "type": "tap"
+    }
+  ]
+}

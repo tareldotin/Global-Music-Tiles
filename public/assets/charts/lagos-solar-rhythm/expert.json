@@ -1,0 +1,1353 @@
+{
+  "version": 1,
+  "songId": "lagos-solar-rhythm",
+  "difficulty": "expert",
+  "bpm": 114,
+  "scrollRate": 0.98,
+  "notes": [
+    {
+      "id": "lagos-solar-rhythm-expert-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-1",
+      "timeMs": 2026,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-2",
+      "timeMs": 2553,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-3",
+      "timeMs": 3079,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-4",
+      "timeMs": 3605,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-5",
+      "timeMs": 3868,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-6",
+      "timeMs": 4132,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-7",
+      "timeMs": 4395,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-8",
+      "timeMs": 4658,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-9",
+      "timeMs": 4921,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-10",
+      "timeMs": 5184,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-11",
+      "timeMs": 5447,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-12",
+      "timeMs": 5711,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-13",
+      "timeMs": 6237,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-14",
+      "timeMs": 6763,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-15",
+      "timeMs": 7289,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-16",
+      "timeMs": 7816,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-17",
+      "timeMs": 8079,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-18",
+      "timeMs": 8342,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-19",
+      "timeMs": 8605,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-20",
+      "timeMs": 8868,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-21",
+      "timeMs": 9132,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-22",
+      "timeMs": 9395,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-23",
+      "timeMs": 9658,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-24",
+      "timeMs": 9921,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-25",
+      "timeMs": 9921,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-26",
+      "timeMs": 10053,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-27",
+      "timeMs": 10184,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-28",
+      "timeMs": 10316,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-29",
+      "timeMs": 10447,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-30",
+      "timeMs": 10579,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-31",
+      "timeMs": 10711,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-32",
+      "timeMs": 10842,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-34",
+      "timeMs": 10974,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-33",
+      "timeMs": 10974,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-35",
+      "timeMs": 11105,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-36",
+      "timeMs": 11237,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-37",
+      "timeMs": 11368,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-38",
+      "timeMs": 11500,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-39",
+      "timeMs": 11632,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-40",
+      "timeMs": 11763,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-41",
+      "timeMs": 11895,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-43",
+      "timeMs": 12026,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-5-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-42",
+      "timeMs": 12026,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-5-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-44",
+      "timeMs": 12158,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-45",
+      "timeMs": 12289,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-46",
+      "timeMs": 12421,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-47",
+      "timeMs": 12553,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-48",
+      "timeMs": 12684,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-49",
+      "timeMs": 12816,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-50",
+      "timeMs": 12947,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-51",
+      "timeMs": 13079,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-5-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-52",
+      "timeMs": 13079,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-5-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-53",
+      "timeMs": 13211,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-54",
+      "timeMs": 13342,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-55",
+      "timeMs": 13474,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-56",
+      "timeMs": 13605,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-57",
+      "timeMs": 13737,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-58",
+      "timeMs": 13868,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-59",
+      "timeMs": 14000,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-60",
+      "timeMs": 14132,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-6-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-61",
+      "timeMs": 14132,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-6-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-62",
+      "timeMs": 14263,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-63",
+      "timeMs": 14395,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-64",
+      "timeMs": 14526,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-65",
+      "timeMs": 14658,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-66",
+      "timeMs": 14789,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-67",
+      "timeMs": 14921,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-68",
+      "timeMs": 15053,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-70",
+      "timeMs": 15184,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-69",
+      "timeMs": 15184,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-71",
+      "timeMs": 15316,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-72",
+      "timeMs": 15447,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-73",
+      "timeMs": 15579,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-74",
+      "timeMs": 15711,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-75",
+      "timeMs": 15842,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-76",
+      "timeMs": 15974,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-77",
+      "timeMs": 16105,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-79",
+      "timeMs": 16237,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-7-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-78",
+      "timeMs": 16237,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-7-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-80",
+      "timeMs": 16368,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-81",
+      "timeMs": 16500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-82",
+      "timeMs": 16632,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-83",
+      "timeMs": 16763,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-84",
+      "timeMs": 16895,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-85",
+      "timeMs": 17026,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-86",
+      "timeMs": 17158,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-87",
+      "timeMs": 17289,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-7-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-88",
+      "timeMs": 17289,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-7-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-89",
+      "timeMs": 17421,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-90",
+      "timeMs": 17553,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-91",
+      "timeMs": 17684,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-92",
+      "timeMs": 17816,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-93",
+      "timeMs": 17947,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-94",
+      "timeMs": 18079,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-95",
+      "timeMs": 18211,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-96",
+      "timeMs": 18342,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-8-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-97",
+      "timeMs": 18342,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-8-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-98",
+      "timeMs": 18474,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-99",
+      "timeMs": 18605,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-100",
+      "timeMs": 18737,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-101",
+      "timeMs": 18868,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-102",
+      "timeMs": 19000,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-103",
+      "timeMs": 19132,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-104",
+      "timeMs": 19263,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-106",
+      "timeMs": 19395,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-105",
+      "timeMs": 19395,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-107",
+      "timeMs": 19526,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-108",
+      "timeMs": 19658,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-109",
+      "timeMs": 19789,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-110",
+      "timeMs": 19921,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-111",
+      "timeMs": 20053,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-112",
+      "timeMs": 20184,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-113",
+      "timeMs": 20316,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-115",
+      "timeMs": 20447,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-9-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-114",
+      "timeMs": 20447,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-9-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-116",
+      "timeMs": 20579,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-117",
+      "timeMs": 20711,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-118",
+      "timeMs": 20842,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-119",
+      "timeMs": 20974,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-120",
+      "timeMs": 21105,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-121",
+      "timeMs": 21237,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-122",
+      "timeMs": 21368,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-123",
+      "timeMs": 21500,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-9-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-124",
+      "timeMs": 21500,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-9-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-125",
+      "timeMs": 21632,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-126",
+      "timeMs": 21763,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-127",
+      "timeMs": 21895,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-128",
+      "timeMs": 22026,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-129",
+      "timeMs": 22158,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-130",
+      "timeMs": 22289,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-131",
+      "timeMs": 22421,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-132",
+      "timeMs": 22553,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-10-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-133",
+      "timeMs": 22553,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-10-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-134",
+      "timeMs": 22684,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-135",
+      "timeMs": 22816,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-136",
+      "timeMs": 22947,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-137",
+      "timeMs": 23079,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-138",
+      "timeMs": 23211,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-139",
+      "timeMs": 23342,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-140",
+      "timeMs": 23474,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-141",
+      "timeMs": 23605,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-142",
+      "timeMs": 23605,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-143",
+      "timeMs": 23737,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-144",
+      "timeMs": 23868,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-145",
+      "timeMs": 24000,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-146",
+      "timeMs": 24132,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-147",
+      "timeMs": 24263,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-148",
+      "timeMs": 24395,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-149",
+      "timeMs": 24526,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-151",
+      "timeMs": 24658,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-11-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-150",
+      "timeMs": 24658,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-11-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-152",
+      "timeMs": 24789,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-153",
+      "timeMs": 24921,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-154",
+      "timeMs": 25053,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-155",
+      "timeMs": 25184,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-156",
+      "timeMs": 25316,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-157",
+      "timeMs": 25447,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-158",
+      "timeMs": 25579,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-159",
+      "timeMs": 25711,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-11-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-160",
+      "timeMs": 25711,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-11-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-161",
+      "timeMs": 25842,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-162",
+      "timeMs": 25974,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-163",
+      "timeMs": 26105,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-164",
+      "timeMs": 26237,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-165",
+      "timeMs": 26368,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-166",
+      "timeMs": 26500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-167",
+      "timeMs": 26632,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-168",
+      "timeMs": 26763,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-169",
+      "timeMs": 27289,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-170",
+      "timeMs": 27816,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-171",
+      "timeMs": 28342,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-172",
+      "timeMs": 28868,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-173",
+      "timeMs": 29132,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-174",
+      "timeMs": 29395,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-175",
+      "timeMs": 29658,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-176",
+      "timeMs": 29921,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-177",
+      "timeMs": 30184,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-178",
+      "timeMs": 30447,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-179",
+      "timeMs": 30711,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-180",
+      "timeMs": 30974,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-181",
+      "timeMs": 30974,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-182",
+      "timeMs": 31105,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-183",
+      "timeMs": 31237,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-184",
+      "timeMs": 31368,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-185",
+      "timeMs": 31500,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-186",
+      "timeMs": 31632,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-187",
+      "timeMs": 31763,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-188",
+      "timeMs": 31895,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-189",
+      "timeMs": 32026,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-190",
+      "timeMs": 32026,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-191",
+      "timeMs": 32158,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-192",
+      "timeMs": 32289,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-193",
+      "timeMs": 32421,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-194",
+      "timeMs": 32553,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-195",
+      "timeMs": 32684,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-196",
+      "timeMs": 32816,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-197",
+      "timeMs": 32947,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-199",
+      "timeMs": 33079,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-15-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-198",
+      "timeMs": 33079,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-15-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-200",
+      "timeMs": 33211,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-201",
+      "timeMs": 33342,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-202",
+      "timeMs": 33474,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-203",
+      "timeMs": 33605,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-204",
+      "timeMs": 33737,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-205",
+      "timeMs": 33868,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-206",
+      "timeMs": 34000,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-207",
+      "timeMs": 34132,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-15-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-208",
+      "timeMs": 34132,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-15-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-209",
+      "timeMs": 34263,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-210",
+      "timeMs": 34395,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-211",
+      "timeMs": 34526,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-212",
+      "timeMs": 34658,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-213",
+      "timeMs": 34789,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-214",
+      "timeMs": 34921,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-expert-215",
+      "timeMs": 35053,
+      "lane": 0,
+      "type": "tap"
+    }
+  ]
+}

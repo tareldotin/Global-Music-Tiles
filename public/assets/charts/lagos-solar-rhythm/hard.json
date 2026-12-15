@@ -1,0 +1,1009 @@
+{
+  "version": 1,
+  "songId": "lagos-solar-rhythm",
+  "difficulty": "hard",
+  "bpm": 114,
+  "scrollRate": 0.82,
+  "notes": [
+    {
+      "id": "lagos-solar-rhythm-hard-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-1",
+      "timeMs": 2026,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-2",
+      "timeMs": 2553,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-3",
+      "timeMs": 3079,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-4",
+      "timeMs": 3605,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-5",
+      "timeMs": 3868,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-6",
+      "timeMs": 4132,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-7",
+      "timeMs": 4395,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-8",
+      "timeMs": 4658,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-9",
+      "timeMs": 4921,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-10",
+      "timeMs": 5184,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-11",
+      "timeMs": 5447,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-12",
+      "timeMs": 5711,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-13",
+      "timeMs": 6237,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-14",
+      "timeMs": 6763,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-15",
+      "timeMs": 7289,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-16",
+      "timeMs": 7816,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-17",
+      "timeMs": 8079,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-18",
+      "timeMs": 8342,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-19",
+      "timeMs": 8605,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-20",
+      "timeMs": 8868,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-21",
+      "timeMs": 9132,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-22",
+      "timeMs": 9395,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-23",
+      "timeMs": 9658,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-24",
+      "timeMs": 9921,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-25",
+      "timeMs": 9921,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-26",
+      "timeMs": 10184,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-27",
+      "timeMs": 10447,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-28",
+      "timeMs": 10711,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-30",
+      "timeMs": 10974,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-29",
+      "timeMs": 10974,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-31",
+      "timeMs": 11237,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-32",
+      "timeMs": 11500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-33",
+      "timeMs": 11763,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-34",
+      "timeMs": 12026,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-35",
+      "timeMs": 12158,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-36",
+      "timeMs": 12289,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-37",
+      "timeMs": 12421,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-38",
+      "timeMs": 12553,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-39",
+      "timeMs": 12684,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-40",
+      "timeMs": 12816,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-41",
+      "timeMs": 12947,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-42",
+      "timeMs": 13079,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-43",
+      "timeMs": 13211,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-44",
+      "timeMs": 13342,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-45",
+      "timeMs": 13474,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-46",
+      "timeMs": 13605,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-47",
+      "timeMs": 13737,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-48",
+      "timeMs": 13868,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-49",
+      "timeMs": 14000,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-50",
+      "timeMs": 14132,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-51",
+      "timeMs": 14395,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-52",
+      "timeMs": 14658,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-53",
+      "timeMs": 14921,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-55",
+      "timeMs": 15184,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-54",
+      "timeMs": 15184,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-56",
+      "timeMs": 15447,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-57",
+      "timeMs": 15711,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-58",
+      "timeMs": 15974,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-59",
+      "timeMs": 16237,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-60",
+      "timeMs": 16368,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-61",
+      "timeMs": 16500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-62",
+      "timeMs": 16632,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-63",
+      "timeMs": 16763,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-64",
+      "timeMs": 16895,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-65",
+      "timeMs": 17026,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-66",
+      "timeMs": 17158,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-67",
+      "timeMs": 17289,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-68",
+      "timeMs": 17421,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-69",
+      "timeMs": 17553,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-70",
+      "timeMs": 17684,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-71",
+      "timeMs": 17816,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-72",
+      "timeMs": 17947,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-73",
+      "timeMs": 18079,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-74",
+      "timeMs": 18211,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-75",
+      "timeMs": 18342,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-76",
+      "timeMs": 18605,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-77",
+      "timeMs": 18868,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-78",
+      "timeMs": 19132,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-80",
+      "timeMs": 19395,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-79",
+      "timeMs": 19395,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-81",
+      "timeMs": 19658,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-82",
+      "timeMs": 19921,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-83",
+      "timeMs": 20184,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-84",
+      "timeMs": 20447,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-85",
+      "timeMs": 20579,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-86",
+      "timeMs": 20711,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-87",
+      "timeMs": 20842,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-88",
+      "timeMs": 20974,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-89",
+      "timeMs": 21105,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-90",
+      "timeMs": 21237,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-91",
+      "timeMs": 21368,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-92",
+      "timeMs": 21500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-93",
+      "timeMs": 21632,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-94",
+      "timeMs": 21763,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-95",
+      "timeMs": 21895,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-96",
+      "timeMs": 22026,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-97",
+      "timeMs": 22158,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-98",
+      "timeMs": 22289,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-99",
+      "timeMs": 22421,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-100",
+      "timeMs": 22553,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-101",
+      "timeMs": 22816,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-102",
+      "timeMs": 23079,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-103",
+      "timeMs": 23342,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-105",
+      "timeMs": 23605,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-104",
+      "timeMs": 23605,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-106",
+      "timeMs": 23868,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-107",
+      "timeMs": 24132,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-108",
+      "timeMs": 24395,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-109",
+      "timeMs": 24658,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-110",
+      "timeMs": 24789,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-111",
+      "timeMs": 24921,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-112",
+      "timeMs": 25053,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-113",
+      "timeMs": 25184,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-114",
+      "timeMs": 25316,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-115",
+      "timeMs": 25447,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-116",
+      "timeMs": 25579,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-117",
+      "timeMs": 25711,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-118",
+      "timeMs": 25842,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-119",
+      "timeMs": 25974,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-120",
+      "timeMs": 26105,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-121",
+      "timeMs": 26237,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-122",
+      "timeMs": 26368,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-123",
+      "timeMs": 26500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-124",
+      "timeMs": 26632,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-125",
+      "timeMs": 26763,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-126",
+      "timeMs": 27289,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-127",
+      "timeMs": 27816,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-128",
+      "timeMs": 28342,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-129",
+      "timeMs": 28868,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-130",
+      "timeMs": 29132,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-131",
+      "timeMs": 29395,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-132",
+      "timeMs": 29658,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-133",
+      "timeMs": 29921,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-134",
+      "timeMs": 30184,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-135",
+      "timeMs": 30447,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-136",
+      "timeMs": 30711,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-137",
+      "timeMs": 30974,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-138",
+      "timeMs": 30974,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-139",
+      "timeMs": 31237,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-140",
+      "timeMs": 31500,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-141",
+      "timeMs": 31763,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-143",
+      "timeMs": 32026,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-142",
+      "timeMs": 32026,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-144",
+      "timeMs": 32289,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-145",
+      "timeMs": 32553,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-146",
+      "timeMs": 32816,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-147",
+      "timeMs": 33079,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-148",
+      "timeMs": 33211,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-149",
+      "timeMs": 33342,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-150",
+      "timeMs": 33474,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-151",
+      "timeMs": 33605,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-152",
+      "timeMs": 33737,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-153",
+      "timeMs": 33868,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-154",
+      "timeMs": 34000,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-155",
+      "timeMs": 34132,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-156",
+      "timeMs": 34263,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-157",
+      "timeMs": 34395,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-158",
+      "timeMs": 34526,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-159",
+      "timeMs": 34658,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 461
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-160",
+      "timeMs": 34789,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-161",
+      "timeMs": 34921,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "lagos-solar-rhythm-hard-162",
+      "timeMs": 35053,
+      "lane": 0,
+      "type": "tap"
+    }
+  ]
+}

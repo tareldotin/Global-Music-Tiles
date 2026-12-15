@@ -1,0 +1,1315 @@
+{
+  "version": 1,
+  "songId": "vienna-moonrise-remix",
+  "difficulty": "hard",
+  "bpm": 138,
+  "scrollRate": 0.82,
+  "notes": [
+    {
+      "id": "vienna-moonrise-remix-hard-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-1",
+      "timeMs": 1935,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-2",
+      "timeMs": 2370,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-3",
+      "timeMs": 2804,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-4",
+      "timeMs": 3239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-5",
+      "timeMs": 3457,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-6",
+      "timeMs": 3674,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-7",
+      "timeMs": 3891,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-8",
+      "timeMs": 4109,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-9",
+      "timeMs": 4326,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-10",
+      "timeMs": 4543,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-11",
+      "timeMs": 4761,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-12",
+      "timeMs": 4978,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-13",
+      "timeMs": 5413,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-14",
+      "timeMs": 5848,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-15",
+      "timeMs": 6283,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-16",
+      "timeMs": 6717,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-17",
+      "timeMs": 6935,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-18",
+      "timeMs": 7152,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-19",
+      "timeMs": 7370,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-20",
+      "timeMs": 7587,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-21",
+      "timeMs": 7804,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-22",
+      "timeMs": 8022,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-23",
+      "timeMs": 8239,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-24",
+      "timeMs": 8457,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-25",
+      "timeMs": 8457,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-26",
+      "timeMs": 8674,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-27",
+      "timeMs": 8891,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-28",
+      "timeMs": 9109,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-30",
+      "timeMs": 9326,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-29",
+      "timeMs": 9326,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-31",
+      "timeMs": 9543,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-32",
+      "timeMs": 9761,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-33",
+      "timeMs": 9978,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-34",
+      "timeMs": 10196,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-35",
+      "timeMs": 10304,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-36",
+      "timeMs": 10413,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-37",
+      "timeMs": 10522,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-38",
+      "timeMs": 10630,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-39",
+      "timeMs": 10739,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-40",
+      "timeMs": 10848,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-41",
+      "timeMs": 10957,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-42",
+      "timeMs": 11065,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-43",
+      "timeMs": 11174,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-44",
+      "timeMs": 11283,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-45",
+      "timeMs": 11391,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-46",
+      "timeMs": 11500,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-47",
+      "timeMs": 11609,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-48",
+      "timeMs": 11717,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-49",
+      "timeMs": 11826,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-50",
+      "timeMs": 11935,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-51",
+      "timeMs": 12152,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-52",
+      "timeMs": 12370,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-53",
+      "timeMs": 12587,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-54",
+      "timeMs": 12804,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-55",
+      "timeMs": 12804,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-56",
+      "timeMs": 13022,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-57",
+      "timeMs": 13239,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-58",
+      "timeMs": 13457,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-59",
+      "timeMs": 13674,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-60",
+      "timeMs": 13783,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-61",
+      "timeMs": 13891,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-62",
+      "timeMs": 14000,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-63",
+      "timeMs": 14109,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-64",
+      "timeMs": 14217,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-65",
+      "timeMs": 14326,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-66",
+      "timeMs": 14435,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-67",
+      "timeMs": 14543,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-68",
+      "timeMs": 14652,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-69",
+      "timeMs": 14761,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-70",
+      "timeMs": 14870,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-71",
+      "timeMs": 14978,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-72",
+      "timeMs": 15087,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-73",
+      "timeMs": 15196,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-74",
+      "timeMs": 15304,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-75",
+      "timeMs": 15413,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-76",
+      "timeMs": 15630,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-77",
+      "timeMs": 15848,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-78",
+      "timeMs": 16065,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-80",
+      "timeMs": 16283,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-79",
+      "timeMs": 16283,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-81",
+      "timeMs": 16500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-82",
+      "timeMs": 16717,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-83",
+      "timeMs": 16935,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-84",
+      "timeMs": 17152,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-85",
+      "timeMs": 17261,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-86",
+      "timeMs": 17370,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-87",
+      "timeMs": 17478,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-88",
+      "timeMs": 17587,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-89",
+      "timeMs": 17696,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-90",
+      "timeMs": 17804,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-91",
+      "timeMs": 17913,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-92",
+      "timeMs": 18022,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-93",
+      "timeMs": 18130,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-94",
+      "timeMs": 18239,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-95",
+      "timeMs": 18348,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-96",
+      "timeMs": 18457,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-97",
+      "timeMs": 18565,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-98",
+      "timeMs": 18674,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-99",
+      "timeMs": 18783,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-100",
+      "timeMs": 18891,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-101",
+      "timeMs": 19109,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-102",
+      "timeMs": 19326,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-103",
+      "timeMs": 19543,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-104",
+      "timeMs": 19761,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-105",
+      "timeMs": 19761,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-106",
+      "timeMs": 19978,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-107",
+      "timeMs": 20196,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-108",
+      "timeMs": 20413,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-109",
+      "timeMs": 20630,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-110",
+      "timeMs": 20739,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-111",
+      "timeMs": 20848,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-112",
+      "timeMs": 20957,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-113",
+      "timeMs": 21065,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-114",
+      "timeMs": 21174,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-115",
+      "timeMs": 21283,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-116",
+      "timeMs": 21391,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-117",
+      "timeMs": 21500,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-118",
+      "timeMs": 21609,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-119",
+      "timeMs": 21717,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-120",
+      "timeMs": 21826,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-121",
+      "timeMs": 21935,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-122",
+      "timeMs": 22043,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-123",
+      "timeMs": 22152,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-124",
+      "timeMs": 22261,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-125",
+      "timeMs": 22370,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-126",
+      "timeMs": 22804,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-127",
+      "timeMs": 23239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-128",
+      "timeMs": 23674,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-129",
+      "timeMs": 24109,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-130",
+      "timeMs": 24326,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-131",
+      "timeMs": 24543,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-132",
+      "timeMs": 24761,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-133",
+      "timeMs": 24978,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-134",
+      "timeMs": 25196,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-135",
+      "timeMs": 25413,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-136",
+      "timeMs": 25630,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-137",
+      "timeMs": 25848,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-138",
+      "timeMs": 25848,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-139",
+      "timeMs": 26065,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-140",
+      "timeMs": 26283,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-141",
+      "timeMs": 26500,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-142",
+      "timeMs": 26717,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-143",
+      "timeMs": 26717,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-144",
+      "timeMs": 26935,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-145",
+      "timeMs": 27152,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-146",
+      "timeMs": 27370,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-147",
+      "timeMs": 27587,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-148",
+      "timeMs": 27696,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-149",
+      "timeMs": 27804,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-150",
+      "timeMs": 27913,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-151",
+      "timeMs": 28022,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-152",
+      "timeMs": 28130,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-153",
+      "timeMs": 28239,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-154",
+      "timeMs": 28348,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-155",
+      "timeMs": 28457,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-156",
+      "timeMs": 28565,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-157",
+      "timeMs": 28674,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-158",
+      "timeMs": 28783,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-159",
+      "timeMs": 28891,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-160",
+      "timeMs": 29000,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-161",
+      "timeMs": 29109,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-162",
+      "timeMs": 29217,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-163",
+      "timeMs": 29326,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-164",
+      "timeMs": 29543,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-165",
+      "timeMs": 29761,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-166",
+      "timeMs": 29978,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-168",
+      "timeMs": 30196,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-16-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-167",
+      "timeMs": 30196,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-16-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-169",
+      "timeMs": 30413,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-170",
+      "timeMs": 30630,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-171",
+      "timeMs": 30848,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-172",
+      "timeMs": 31065,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-173",
+      "timeMs": 31174,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-174",
+      "timeMs": 31283,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-175",
+      "timeMs": 31391,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-176",
+      "timeMs": 31500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-177",
+      "timeMs": 31609,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-178",
+      "timeMs": 31717,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-179",
+      "timeMs": 31826,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-180",
+      "timeMs": 31935,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-181",
+      "timeMs": 32043,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-182",
+      "timeMs": 32152,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-183",
+      "timeMs": 32261,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-184",
+      "timeMs": 32370,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-185",
+      "timeMs": 32478,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-186",
+      "timeMs": 32587,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-187",
+      "timeMs": 32696,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-188",
+      "timeMs": 32804,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-189",
+      "timeMs": 33022,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-190",
+      "timeMs": 33239,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-191",
+      "timeMs": 33457,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-192",
+      "timeMs": 33674,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-18-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-193",
+      "timeMs": 33674,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-18-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-194",
+      "timeMs": 33891,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-195",
+      "timeMs": 34109,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-196",
+      "timeMs": 34326,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-197",
+      "timeMs": 34543,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-198",
+      "timeMs": 34652,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-199",
+      "timeMs": 34761,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-200",
+      "timeMs": 34870,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-201",
+      "timeMs": 34978,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-202",
+      "timeMs": 35087,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-203",
+      "timeMs": 35196,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-204",
+      "timeMs": 35304,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-205",
+      "timeMs": 35413,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-206",
+      "timeMs": 35522,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-207",
+      "timeMs": 35630,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-208",
+      "timeMs": 35739,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-209",
+      "timeMs": 35848,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-210",
+      "timeMs": 35957,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-211",
+      "timeMs": 36065,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-hard-212",
+      "timeMs": 36174,
+      "lane": 1,
+      "type": "tap"
+    }
+  ]
+}

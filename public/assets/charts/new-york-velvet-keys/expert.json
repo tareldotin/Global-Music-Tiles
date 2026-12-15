@@ -1,0 +1,1345 @@
+{
+  "version": 1,
+  "songId": "new-york-velvet-keys",
+  "difficulty": "expert",
+  "bpm": 106,
+  "scrollRate": 0.98,
+  "notes": [
+    {
+      "id": "new-york-velvet-keys-expert-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-1",
+      "timeMs": 2066,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-2",
+      "timeMs": 2632,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-3",
+      "timeMs": 3198,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-4",
+      "timeMs": 3764,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-5",
+      "timeMs": 4047,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-6",
+      "timeMs": 4330,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-7",
+      "timeMs": 4613,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-8",
+      "timeMs": 4896,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-9",
+      "timeMs": 5179,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-10",
+      "timeMs": 5462,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-expert-11",
+      "timeMs": 5745,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-12",
+      "timeMs": 6028,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-13",
+      "timeMs": 6594,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-14",
+      "timeMs": 7160,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-15",
+      "timeMs": 7726,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-16",
+      "timeMs": 8292,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-17",
+      "timeMs": 8575,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-18",
+      "timeMs": 8858,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-19",
+      "timeMs": 9142,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-20",
+      "timeMs": 9425,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-21",
+      "timeMs": 9708,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-22",
+      "timeMs": 9991,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-expert-23",
+      "timeMs": 10274,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-24",
+      "timeMs": 10557,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-25",
+      "timeMs": 10557,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-26",
+      "timeMs": 10698,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-27",
+      "timeMs": 10840,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-28",
+      "timeMs": 10981,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-29",
+      "timeMs": 11123,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-30",
+      "timeMs": 11264,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-31",
+      "timeMs": 11406,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-32",
+      "timeMs": 11547,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-33",
+      "timeMs": 11689,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-34",
+      "timeMs": 11689,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-35",
+      "timeMs": 11830,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-36",
+      "timeMs": 11972,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-37",
+      "timeMs": 12113,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-38",
+      "timeMs": 12255,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-39",
+      "timeMs": 12396,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-40",
+      "timeMs": 12538,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-41",
+      "timeMs": 12679,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-42",
+      "timeMs": 12821,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-5-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-43",
+      "timeMs": 12821,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-5-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-44",
+      "timeMs": 12962,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-45",
+      "timeMs": 13104,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-46",
+      "timeMs": 13245,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-47",
+      "timeMs": 13387,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-48",
+      "timeMs": 13528,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-49",
+      "timeMs": 13670,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-50",
+      "timeMs": 13811,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-52",
+      "timeMs": 13953,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-5-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-51",
+      "timeMs": 13953,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-5-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-53",
+      "timeMs": 14094,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-54",
+      "timeMs": 14236,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-55",
+      "timeMs": 14377,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-56",
+      "timeMs": 14519,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-expert-57",
+      "timeMs": 14660,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-58",
+      "timeMs": 14802,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-59",
+      "timeMs": 14943,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-60",
+      "timeMs": 15085,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-61",
+      "timeMs": 15226,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-62",
+      "timeMs": 15368,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-63",
+      "timeMs": 15509,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-64",
+      "timeMs": 15651,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-65",
+      "timeMs": 15792,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-66",
+      "timeMs": 15934,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-67",
+      "timeMs": 16075,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-68",
+      "timeMs": 16217,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-69",
+      "timeMs": 16217,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-70",
+      "timeMs": 16358,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-71",
+      "timeMs": 16500,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-72",
+      "timeMs": 16642,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-73",
+      "timeMs": 16783,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-74",
+      "timeMs": 16925,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-75",
+      "timeMs": 17066,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-76",
+      "timeMs": 17208,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-77",
+      "timeMs": 17349,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-7-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-78",
+      "timeMs": 17349,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-7-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-79",
+      "timeMs": 17491,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-80",
+      "timeMs": 17632,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-81",
+      "timeMs": 17774,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-82",
+      "timeMs": 17915,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-83",
+      "timeMs": 18057,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-84",
+      "timeMs": 18198,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-85",
+      "timeMs": 18340,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-86",
+      "timeMs": 18481,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-7-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-87",
+      "timeMs": 18481,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-7-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-88",
+      "timeMs": 18623,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-89",
+      "timeMs": 18764,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-90",
+      "timeMs": 18906,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-91",
+      "timeMs": 19047,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-expert-92",
+      "timeMs": 19189,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-93",
+      "timeMs": 19330,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-94",
+      "timeMs": 19472,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-95",
+      "timeMs": 19613,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-8-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-96",
+      "timeMs": 19613,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-8-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-97",
+      "timeMs": 19755,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-98",
+      "timeMs": 19896,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-99",
+      "timeMs": 20038,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-100",
+      "timeMs": 20179,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-101",
+      "timeMs": 20321,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-102",
+      "timeMs": 20462,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-103",
+      "timeMs": 20604,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-104",
+      "timeMs": 20745,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-105",
+      "timeMs": 20745,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-106",
+      "timeMs": 20887,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-107",
+      "timeMs": 21028,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-108",
+      "timeMs": 21170,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-109",
+      "timeMs": 21311,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-110",
+      "timeMs": 21453,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-111",
+      "timeMs": 21594,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-112",
+      "timeMs": 21736,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-113",
+      "timeMs": 21877,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-9-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-114",
+      "timeMs": 21877,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-9-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-115",
+      "timeMs": 22019,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-116",
+      "timeMs": 22160,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-117",
+      "timeMs": 22302,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-118",
+      "timeMs": 22443,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-119",
+      "timeMs": 22585,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-120",
+      "timeMs": 22726,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-121",
+      "timeMs": 22868,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-123",
+      "timeMs": 23009,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-9-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-122",
+      "timeMs": 23009,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-9-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-124",
+      "timeMs": 23151,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-125",
+      "timeMs": 23292,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-126",
+      "timeMs": 23434,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-127",
+      "timeMs": 23575,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-expert-128",
+      "timeMs": 23717,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-129",
+      "timeMs": 23858,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-130",
+      "timeMs": 24000,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-132",
+      "timeMs": 24142,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-10-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-131",
+      "timeMs": 24142,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-10-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-133",
+      "timeMs": 24283,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-134",
+      "timeMs": 24425,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-135",
+      "timeMs": 24566,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-136",
+      "timeMs": 24708,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-137",
+      "timeMs": 24849,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-138",
+      "timeMs": 24991,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-139",
+      "timeMs": 25132,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-140",
+      "timeMs": 25274,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-141",
+      "timeMs": 25274,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-142",
+      "timeMs": 25415,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-143",
+      "timeMs": 25557,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-144",
+      "timeMs": 25698,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-145",
+      "timeMs": 25840,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-146",
+      "timeMs": 25981,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-147",
+      "timeMs": 26123,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-148",
+      "timeMs": 26264,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-149",
+      "timeMs": 26406,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-11-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-150",
+      "timeMs": 26406,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-11-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-151",
+      "timeMs": 26547,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-152",
+      "timeMs": 26689,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-153",
+      "timeMs": 26830,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-154",
+      "timeMs": 26972,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-155",
+      "timeMs": 27113,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-156",
+      "timeMs": 27255,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-157",
+      "timeMs": 27396,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-158",
+      "timeMs": 27538,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-11-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-159",
+      "timeMs": 27538,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-11-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-160",
+      "timeMs": 27679,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-161",
+      "timeMs": 27821,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-162",
+      "timeMs": 27962,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-163",
+      "timeMs": 28104,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-expert-164",
+      "timeMs": 28245,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-165",
+      "timeMs": 28387,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-166",
+      "timeMs": 28528,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-167",
+      "timeMs": 28670,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-168",
+      "timeMs": 29236,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-169",
+      "timeMs": 29802,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-170",
+      "timeMs": 30368,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-171",
+      "timeMs": 30934,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-172",
+      "timeMs": 31217,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-173",
+      "timeMs": 31500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-174",
+      "timeMs": 31783,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-175",
+      "timeMs": 32066,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-176",
+      "timeMs": 32349,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-177",
+      "timeMs": 32632,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-expert-178",
+      "timeMs": 32915,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-180",
+      "timeMs": 33198,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-179",
+      "timeMs": 33198,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-181",
+      "timeMs": 33340,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-182",
+      "timeMs": 33481,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-183",
+      "timeMs": 33623,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-184",
+      "timeMs": 33764,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-185",
+      "timeMs": 33906,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-186",
+      "timeMs": 34047,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-187",
+      "timeMs": 34189,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-188",
+      "timeMs": 34330,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-189",
+      "timeMs": 34330,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-190",
+      "timeMs": 34472,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-191",
+      "timeMs": 34613,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-192",
+      "timeMs": 34755,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-193",
+      "timeMs": 34896,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-194",
+      "timeMs": 35038,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-195",
+      "timeMs": 35179,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-196",
+      "timeMs": 35321,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-197",
+      "timeMs": 35462,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-15-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-198",
+      "timeMs": 35462,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-15-0"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-199",
+      "timeMs": 35604,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-200",
+      "timeMs": 35745,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-201",
+      "timeMs": 35887,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-202",
+      "timeMs": 36028,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-203",
+      "timeMs": 36170,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-204",
+      "timeMs": 36311,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-205",
+      "timeMs": 36453,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-206",
+      "timeMs": 36594,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-15-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-207",
+      "timeMs": 36594,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-15-8"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-208",
+      "timeMs": 36736,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-209",
+      "timeMs": 36877,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-210",
+      "timeMs": 37019,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-211",
+      "timeMs": 37160,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-expert-212",
+      "timeMs": 37302,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-213",
+      "timeMs": 37443,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-expert-214",
+      "timeMs": 37585,
+      "lane": 1,
+      "type": "tap"
+    }
+  ]
+}

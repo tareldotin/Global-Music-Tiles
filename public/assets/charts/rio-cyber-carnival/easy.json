@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "songId": "rio-cyber-carnival",
+  "difficulty": "easy",
+  "bpm": 124,
+  "scrollRate": 0.52,
+  "notes": [
+    {
+      "id": "rio-cyber-carnival-easy-0",
+      "timeMs": 1500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-1",
+      "timeMs": 2468,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-2",
+      "timeMs": 3435,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-3",
+      "timeMs": 4403,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-4",
+      "timeMs": 5371,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-5",
+      "timeMs": 6339,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-6",
+      "timeMs": 7306,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-7",
+      "timeMs": 8274,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-8",
+      "timeMs": 9242,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-9",
+      "timeMs": 9726,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-10",
+      "timeMs": 10210,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-11",
+      "timeMs": 10694,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-12",
+      "timeMs": 11177,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-13",
+      "timeMs": 11661,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-14",
+      "timeMs": 12145,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-15",
+      "timeMs": 12629,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-easy-16",
+      "timeMs": 13113,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-17",
+      "timeMs": 13597,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-18",
+      "timeMs": 14081,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-19",
+      "timeMs": 14565,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-20",
+      "timeMs": 15048,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-21",
+      "timeMs": 15532,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-22",
+      "timeMs": 16016,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-23",
+      "timeMs": 16500,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-easy-24",
+      "timeMs": 16984,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-25",
+      "timeMs": 17468,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-26",
+      "timeMs": 17952,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-27",
+      "timeMs": 18435,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-28",
+      "timeMs": 18919,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-29",
+      "timeMs": 19403,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-30",
+      "timeMs": 19887,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-31",
+      "timeMs": 20371,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-easy-32",
+      "timeMs": 20855,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-33",
+      "timeMs": 21339,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-34",
+      "timeMs": 21823,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-35",
+      "timeMs": 22306,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-36",
+      "timeMs": 22790,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-37",
+      "timeMs": 23274,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-38",
+      "timeMs": 23758,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-39",
+      "timeMs": 24242,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-easy-40",
+      "timeMs": 24726,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-41",
+      "timeMs": 25694,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-42",
+      "timeMs": 26661,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-43",
+      "timeMs": 27629,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-44",
+      "timeMs": 28597,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-45",
+      "timeMs": 29081,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-46",
+      "timeMs": 29565,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-47",
+      "timeMs": 30048,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-48",
+      "timeMs": 30532,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-49",
+      "timeMs": 31016,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-50",
+      "timeMs": 31500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-51",
+      "timeMs": 31984,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-easy-52",
+      "timeMs": 32468,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-53",
+      "timeMs": 32952,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-54",
+      "timeMs": 33435,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-55",
+      "timeMs": 33919,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-56",
+      "timeMs": 34403,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-57",
+      "timeMs": 34887,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-58",
+      "timeMs": 35371,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-easy-59",
+      "timeMs": 35855,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 423
+    }
+  ]
+}

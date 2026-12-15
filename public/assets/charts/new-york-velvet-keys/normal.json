@@ -1,0 +1,593 @@
+{
+  "version": 1,
+  "songId": "new-york-velvet-keys",
+  "difficulty": "normal",
+  "bpm": 106,
+  "scrollRate": 0.66,
+  "notes": [
+    {
+      "id": "new-york-velvet-keys-normal-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-1",
+      "timeMs": 2066,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-2",
+      "timeMs": 2632,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-3",
+      "timeMs": 3198,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-4",
+      "timeMs": 3764,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-5",
+      "timeMs": 4047,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-6",
+      "timeMs": 4330,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-7",
+      "timeMs": 4613,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-8",
+      "timeMs": 4896,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-9",
+      "timeMs": 5179,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-10",
+      "timeMs": 5462,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-normal-11",
+      "timeMs": 5745,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-12",
+      "timeMs": 6028,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-13",
+      "timeMs": 6594,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-14",
+      "timeMs": 7160,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-15",
+      "timeMs": 7726,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-16",
+      "timeMs": 8292,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-17",
+      "timeMs": 8575,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-18",
+      "timeMs": 8858,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-19",
+      "timeMs": 9142,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-20",
+      "timeMs": 9425,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-21",
+      "timeMs": 9708,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-22",
+      "timeMs": 9991,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-normal-23",
+      "timeMs": 10274,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-24",
+      "timeMs": 10557,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-25",
+      "timeMs": 11123,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-26",
+      "timeMs": 11689,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-27",
+      "timeMs": 12255,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-28",
+      "timeMs": 12821,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-29",
+      "timeMs": 13104,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-30",
+      "timeMs": 13387,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-31",
+      "timeMs": 13670,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-32",
+      "timeMs": 13953,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-33",
+      "timeMs": 14236,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-34",
+      "timeMs": 14519,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-normal-35",
+      "timeMs": 14802,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-36",
+      "timeMs": 15085,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-37",
+      "timeMs": 15651,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-38",
+      "timeMs": 16217,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-39",
+      "timeMs": 16783,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-40",
+      "timeMs": 17349,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-41",
+      "timeMs": 17632,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-42",
+      "timeMs": 17915,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-43",
+      "timeMs": 18198,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-44",
+      "timeMs": 18481,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-45",
+      "timeMs": 18764,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-46",
+      "timeMs": 19047,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-normal-47",
+      "timeMs": 19330,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-48",
+      "timeMs": 19613,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-49",
+      "timeMs": 20179,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-50",
+      "timeMs": 20745,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-51",
+      "timeMs": 21311,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-52",
+      "timeMs": 21877,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-53",
+      "timeMs": 22160,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-54",
+      "timeMs": 22443,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-55",
+      "timeMs": 22726,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-56",
+      "timeMs": 23009,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-57",
+      "timeMs": 23292,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-58",
+      "timeMs": 23575,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-normal-59",
+      "timeMs": 23858,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-60",
+      "timeMs": 24142,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-61",
+      "timeMs": 24708,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-62",
+      "timeMs": 25274,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-63",
+      "timeMs": 25840,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-64",
+      "timeMs": 26406,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-65",
+      "timeMs": 26689,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-66",
+      "timeMs": 26972,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-67",
+      "timeMs": 27255,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-68",
+      "timeMs": 27538,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-69",
+      "timeMs": 27821,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-70",
+      "timeMs": 28104,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-normal-71",
+      "timeMs": 28387,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-72",
+      "timeMs": 28670,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-73",
+      "timeMs": 29236,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-74",
+      "timeMs": 29802,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-75",
+      "timeMs": 30368,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-76",
+      "timeMs": 30934,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-77",
+      "timeMs": 31217,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-78",
+      "timeMs": 31500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-79",
+      "timeMs": 31783,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-80",
+      "timeMs": 32066,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-81",
+      "timeMs": 32349,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-82",
+      "timeMs": 32632,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-normal-83",
+      "timeMs": 32915,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-84",
+      "timeMs": 33198,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-85",
+      "timeMs": 33764,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-86",
+      "timeMs": 34330,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-87",
+      "timeMs": 34896,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-88",
+      "timeMs": 35462,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-89",
+      "timeMs": 35745,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-90",
+      "timeMs": 36028,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-91",
+      "timeMs": 36311,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-92",
+      "timeMs": 36594,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-93",
+      "timeMs": 36877,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "new-york-velvet-keys-normal-94",
+      "timeMs": 37160,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 495
+    },
+    {
+      "id": "new-york-velvet-keys-normal-95",
+      "timeMs": 37443,
+      "lane": 1,
+      "type": "tap"
+    }
+  ]
+}

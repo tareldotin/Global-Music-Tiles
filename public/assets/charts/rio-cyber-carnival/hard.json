@@ -1,0 +1,1178 @@
+{
+  "version": 1,
+  "songId": "rio-cyber-carnival",
+  "difficulty": "hard",
+  "bpm": 124,
+  "scrollRate": 0.82,
+  "notes": [
+    {
+      "id": "rio-cyber-carnival-hard-0",
+      "timeMs": 1500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-1",
+      "timeMs": 1984,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-2",
+      "timeMs": 2468,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-3",
+      "timeMs": 2952,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-4",
+      "timeMs": 3435,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-5",
+      "timeMs": 3677,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-6",
+      "timeMs": 3919,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-7",
+      "timeMs": 4161,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-8",
+      "timeMs": 4403,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-9",
+      "timeMs": 4645,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-10",
+      "timeMs": 4887,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-hard-11",
+      "timeMs": 5129,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-12",
+      "timeMs": 5371,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-13",
+      "timeMs": 5855,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-14",
+      "timeMs": 6339,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-15",
+      "timeMs": 6823,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-16",
+      "timeMs": 7306,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-17",
+      "timeMs": 7548,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-18",
+      "timeMs": 7790,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-19",
+      "timeMs": 8032,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-20",
+      "timeMs": 8274,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-21",
+      "timeMs": 8516,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-22",
+      "timeMs": 8758,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-hard-23",
+      "timeMs": 9000,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-24",
+      "timeMs": 9242,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-25",
+      "timeMs": 9242,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-26",
+      "timeMs": 9484,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-27",
+      "timeMs": 9726,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-28",
+      "timeMs": 9968,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-30",
+      "timeMs": 10210,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-29",
+      "timeMs": 10210,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-31",
+      "timeMs": 10452,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-32",
+      "timeMs": 10694,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-33",
+      "timeMs": 10935,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-34",
+      "timeMs": 11177,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-35",
+      "timeMs": 11298,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-36",
+      "timeMs": 11419,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-37",
+      "timeMs": 11540,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-38",
+      "timeMs": 11661,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-39",
+      "timeMs": 11782,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-40",
+      "timeMs": 11903,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-41",
+      "timeMs": 12024,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-42",
+      "timeMs": 12145,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-43",
+      "timeMs": 12266,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-44",
+      "timeMs": 12387,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-45",
+      "timeMs": 12508,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-46",
+      "timeMs": 12629,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-hard-47",
+      "timeMs": 12750,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-48",
+      "timeMs": 12871,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-49",
+      "timeMs": 12992,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-50",
+      "timeMs": 13113,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-51",
+      "timeMs": 13355,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-52",
+      "timeMs": 13597,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-53",
+      "timeMs": 13839,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-54",
+      "timeMs": 14081,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-55",
+      "timeMs": 14081,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-56",
+      "timeMs": 14323,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-57",
+      "timeMs": 14565,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-58",
+      "timeMs": 14806,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-59",
+      "timeMs": 15048,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-60",
+      "timeMs": 15169,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-61",
+      "timeMs": 15290,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-62",
+      "timeMs": 15411,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-63",
+      "timeMs": 15532,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-64",
+      "timeMs": 15653,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-65",
+      "timeMs": 15774,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-66",
+      "timeMs": 15895,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-67",
+      "timeMs": 16016,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-68",
+      "timeMs": 16137,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-69",
+      "timeMs": 16258,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-70",
+      "timeMs": 16379,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-71",
+      "timeMs": 16500,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-hard-72",
+      "timeMs": 16621,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-73",
+      "timeMs": 16742,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-74",
+      "timeMs": 16863,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-76",
+      "timeMs": 16984,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-8-0"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-75",
+      "timeMs": 16984,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-8-0"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-77",
+      "timeMs": 17226,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-78",
+      "timeMs": 17468,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-79",
+      "timeMs": 17710,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-81",
+      "timeMs": 17952,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-80",
+      "timeMs": 17952,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-82",
+      "timeMs": 18194,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-83",
+      "timeMs": 18435,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-84",
+      "timeMs": 18677,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-85",
+      "timeMs": 18919,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-86",
+      "timeMs": 19040,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-87",
+      "timeMs": 19161,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-88",
+      "timeMs": 19282,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-89",
+      "timeMs": 19403,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-90",
+      "timeMs": 19524,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-91",
+      "timeMs": 19645,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-92",
+      "timeMs": 19766,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-93",
+      "timeMs": 19887,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-94",
+      "timeMs": 20008,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-95",
+      "timeMs": 20129,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-96",
+      "timeMs": 20250,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-97",
+      "timeMs": 20371,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-hard-98",
+      "timeMs": 20492,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-99",
+      "timeMs": 20613,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-100",
+      "timeMs": 20734,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-101",
+      "timeMs": 20855,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-102",
+      "timeMs": 21097,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-103",
+      "timeMs": 21339,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-104",
+      "timeMs": 21581,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-105",
+      "timeMs": 21823,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-106",
+      "timeMs": 21823,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-107",
+      "timeMs": 22065,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-108",
+      "timeMs": 22306,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-109",
+      "timeMs": 22548,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-110",
+      "timeMs": 22790,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-111",
+      "timeMs": 22911,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-112",
+      "timeMs": 23032,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-113",
+      "timeMs": 23153,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-114",
+      "timeMs": 23274,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-115",
+      "timeMs": 23395,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-116",
+      "timeMs": 23516,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-117",
+      "timeMs": 23637,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-118",
+      "timeMs": 23758,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-119",
+      "timeMs": 23879,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-120",
+      "timeMs": 24000,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-121",
+      "timeMs": 24121,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-122",
+      "timeMs": 24242,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-hard-123",
+      "timeMs": 24363,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-124",
+      "timeMs": 24484,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-125",
+      "timeMs": 24605,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-126",
+      "timeMs": 24726,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-127",
+      "timeMs": 25210,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-128",
+      "timeMs": 25694,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-129",
+      "timeMs": 26177,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-130",
+      "timeMs": 26661,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-131",
+      "timeMs": 26903,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-132",
+      "timeMs": 27145,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-133",
+      "timeMs": 27387,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-134",
+      "timeMs": 27629,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-135",
+      "timeMs": 27871,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-136",
+      "timeMs": 28113,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-hard-137",
+      "timeMs": 28355,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-138",
+      "timeMs": 28597,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-139",
+      "timeMs": 28597,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-140",
+      "timeMs": 28839,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-141",
+      "timeMs": 29081,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-142",
+      "timeMs": 29323,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-143",
+      "timeMs": 29565,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-144",
+      "timeMs": 29565,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-145",
+      "timeMs": 29806,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-146",
+      "timeMs": 30048,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-147",
+      "timeMs": 30290,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-148",
+      "timeMs": 30532,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-149",
+      "timeMs": 30653,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-150",
+      "timeMs": 30774,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-151",
+      "timeMs": 30895,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-152",
+      "timeMs": 31016,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-153",
+      "timeMs": 31137,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-154",
+      "timeMs": 31258,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-155",
+      "timeMs": 31379,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-156",
+      "timeMs": 31500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-157",
+      "timeMs": 31621,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-158",
+      "timeMs": 31742,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-159",
+      "timeMs": 31863,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-160",
+      "timeMs": 31984,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-hard-161",
+      "timeMs": 32105,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-162",
+      "timeMs": 32226,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-163",
+      "timeMs": 32347,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-165",
+      "timeMs": 32468,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-16-0"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-164",
+      "timeMs": 32468,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-16-0"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-166",
+      "timeMs": 32710,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-167",
+      "timeMs": 32952,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-168",
+      "timeMs": 33194,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-170",
+      "timeMs": 33435,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-16-8"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-169",
+      "timeMs": 33435,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-16-8"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-171",
+      "timeMs": 33677,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-172",
+      "timeMs": 33919,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-173",
+      "timeMs": 34161,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-174",
+      "timeMs": 34403,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-175",
+      "timeMs": 34524,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-176",
+      "timeMs": 34645,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-177",
+      "timeMs": 34766,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-178",
+      "timeMs": 34887,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-179",
+      "timeMs": 35008,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-180",
+      "timeMs": 35129,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-181",
+      "timeMs": 35250,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-182",
+      "timeMs": 35371,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-183",
+      "timeMs": 35492,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-184",
+      "timeMs": 35613,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-185",
+      "timeMs": 35734,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-186",
+      "timeMs": 35855,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 423
+    },
+    {
+      "id": "rio-cyber-carnival-hard-187",
+      "timeMs": 35976,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-188",
+      "timeMs": 36097,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "rio-cyber-carnival-hard-189",
+      "timeMs": 36218,
+      "lane": 0,
+      "type": "tap"
+    }
+  ]
+}

@@ -1,0 +1,1337 @@
+{
+  "version": 1,
+  "songId": "mumbai-midnight-pulse",
+  "difficulty": "expert",
+  "bpm": 118,
+  "scrollRate": 0.98,
+  "notes": [
+    {
+      "id": "mumbai-midnight-pulse-expert-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-1",
+      "timeMs": 2008,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-2",
+      "timeMs": 2517,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-3",
+      "timeMs": 3025,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-4",
+      "timeMs": 3534,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-5",
+      "timeMs": 3788,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-6",
+      "timeMs": 4042,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-7",
+      "timeMs": 4297,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-8",
+      "timeMs": 4551,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-9",
+      "timeMs": 4805,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-10",
+      "timeMs": 5059,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 445
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-11",
+      "timeMs": 5314,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-12",
+      "timeMs": 5568,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-13",
+      "timeMs": 6076,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-14",
+      "timeMs": 6585,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-15",
+      "timeMs": 7093,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-16",
+      "timeMs": 7602,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-17",
+      "timeMs": 7856,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-18",
+      "timeMs": 8110,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-19",
+      "timeMs": 8364,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-20",
+      "timeMs": 8619,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-21",
+      "timeMs": 8873,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-22",
+      "timeMs": 9127,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 445
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-23",
+      "timeMs": 9381,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-24",
+      "timeMs": 9636,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-25",
+      "timeMs": 9763,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-26",
+      "timeMs": 9890,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-27",
+      "timeMs": 10017,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-28",
+      "timeMs": 10144,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-29",
+      "timeMs": 10271,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-30",
+      "timeMs": 10398,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-31",
+      "timeMs": 10525,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-32",
+      "timeMs": 10653,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-33",
+      "timeMs": 10653,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-34",
+      "timeMs": 10780,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-35",
+      "timeMs": 10907,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-36",
+      "timeMs": 11034,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-37",
+      "timeMs": 11161,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-38",
+      "timeMs": 11288,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-39",
+      "timeMs": 11415,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-40",
+      "timeMs": 11542,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-41",
+      "timeMs": 11669,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-5-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-42",
+      "timeMs": 11669,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-5-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-43",
+      "timeMs": 11797,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-44",
+      "timeMs": 11924,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-45",
+      "timeMs": 12051,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-46",
+      "timeMs": 12178,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-47",
+      "timeMs": 12305,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-48",
+      "timeMs": 12432,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-49",
+      "timeMs": 12559,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-50",
+      "timeMs": 12686,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-5-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-51",
+      "timeMs": 12686,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-5-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-52",
+      "timeMs": 12814,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-53",
+      "timeMs": 12941,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-54",
+      "timeMs": 13068,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-55",
+      "timeMs": 13195,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 445
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-56",
+      "timeMs": 13322,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-57",
+      "timeMs": 13449,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-58",
+      "timeMs": 13576,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-59",
+      "timeMs": 13703,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-6-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-60",
+      "timeMs": 13703,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-6-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-61",
+      "timeMs": 13831,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-62",
+      "timeMs": 13958,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-63",
+      "timeMs": 14085,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-64",
+      "timeMs": 14212,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-65",
+      "timeMs": 14339,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-66",
+      "timeMs": 14466,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-67",
+      "timeMs": 14593,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-69",
+      "timeMs": 14720,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-68",
+      "timeMs": 14720,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-70",
+      "timeMs": 14847,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-71",
+      "timeMs": 14975,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-72",
+      "timeMs": 15102,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-73",
+      "timeMs": 15229,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-74",
+      "timeMs": 15356,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-75",
+      "timeMs": 15483,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-76",
+      "timeMs": 15610,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-78",
+      "timeMs": 15737,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-7-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-77",
+      "timeMs": 15737,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-7-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-79",
+      "timeMs": 15864,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-80",
+      "timeMs": 15992,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-81",
+      "timeMs": 16119,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-82",
+      "timeMs": 16246,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-83",
+      "timeMs": 16373,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-84",
+      "timeMs": 16500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-85",
+      "timeMs": 16627,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-86",
+      "timeMs": 16754,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-7-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-87",
+      "timeMs": 16754,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-7-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-88",
+      "timeMs": 16881,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-89",
+      "timeMs": 17008,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-90",
+      "timeMs": 17136,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-91",
+      "timeMs": 17263,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 445
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-92",
+      "timeMs": 17390,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-93",
+      "timeMs": 17517,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-94",
+      "timeMs": 17644,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-95",
+      "timeMs": 17771,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-96",
+      "timeMs": 17898,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-97",
+      "timeMs": 18025,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-98",
+      "timeMs": 18153,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-99",
+      "timeMs": 18280,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-100",
+      "timeMs": 18407,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-101",
+      "timeMs": 18534,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-102",
+      "timeMs": 18661,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-103",
+      "timeMs": 18788,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-104",
+      "timeMs": 18788,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-105",
+      "timeMs": 18915,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-106",
+      "timeMs": 19042,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-107",
+      "timeMs": 19169,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-108",
+      "timeMs": 19297,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-109",
+      "timeMs": 19424,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-110",
+      "timeMs": 19551,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-111",
+      "timeMs": 19678,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-112",
+      "timeMs": 19805,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-9-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-113",
+      "timeMs": 19805,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-9-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-114",
+      "timeMs": 19932,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-115",
+      "timeMs": 20059,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-116",
+      "timeMs": 20186,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-117",
+      "timeMs": 20314,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-118",
+      "timeMs": 20441,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-119",
+      "timeMs": 20568,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-120",
+      "timeMs": 20695,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-121",
+      "timeMs": 20822,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-9-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-122",
+      "timeMs": 20822,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-9-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-123",
+      "timeMs": 20949,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-124",
+      "timeMs": 21076,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-125",
+      "timeMs": 21203,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-126",
+      "timeMs": 21331,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 445
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-127",
+      "timeMs": 21458,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-128",
+      "timeMs": 21585,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-129",
+      "timeMs": 21712,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-130",
+      "timeMs": 21839,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-10-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-131",
+      "timeMs": 21839,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-10-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-132",
+      "timeMs": 21966,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-133",
+      "timeMs": 22093,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-134",
+      "timeMs": 22220,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-135",
+      "timeMs": 22347,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-136",
+      "timeMs": 22475,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-137",
+      "timeMs": 22602,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-138",
+      "timeMs": 22729,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-140",
+      "timeMs": 22856,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-139",
+      "timeMs": 22856,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-141",
+      "timeMs": 22983,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-142",
+      "timeMs": 23110,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-143",
+      "timeMs": 23237,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-144",
+      "timeMs": 23364,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-145",
+      "timeMs": 23492,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-146",
+      "timeMs": 23619,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-147",
+      "timeMs": 23746,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-149",
+      "timeMs": 23873,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-11-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-148",
+      "timeMs": 23873,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-11-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-150",
+      "timeMs": 24000,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-151",
+      "timeMs": 24127,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-152",
+      "timeMs": 24254,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-153",
+      "timeMs": 24381,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-154",
+      "timeMs": 24508,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-155",
+      "timeMs": 24636,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-156",
+      "timeMs": 24763,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-157",
+      "timeMs": 24890,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-11-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-158",
+      "timeMs": 24890,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-11-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-159",
+      "timeMs": 25017,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-160",
+      "timeMs": 25144,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-161",
+      "timeMs": 25271,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-162",
+      "timeMs": 25398,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 445
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-163",
+      "timeMs": 25525,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-164",
+      "timeMs": 25653,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-165",
+      "timeMs": 25780,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-166",
+      "timeMs": 25907,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-167",
+      "timeMs": 26415,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-168",
+      "timeMs": 26924,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-169",
+      "timeMs": 27432,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-170",
+      "timeMs": 27941,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-171",
+      "timeMs": 28195,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-172",
+      "timeMs": 28449,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-173",
+      "timeMs": 28703,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-174",
+      "timeMs": 28958,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-175",
+      "timeMs": 29212,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-176",
+      "timeMs": 29466,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 445
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-177",
+      "timeMs": 29720,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-178",
+      "timeMs": 29975,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-179",
+      "timeMs": 29975,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-180",
+      "timeMs": 30102,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-181",
+      "timeMs": 30229,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-182",
+      "timeMs": 30356,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-183",
+      "timeMs": 30483,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-184",
+      "timeMs": 30610,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-185",
+      "timeMs": 30737,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-186",
+      "timeMs": 30864,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-188",
+      "timeMs": 30992,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-187",
+      "timeMs": 30992,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-189",
+      "timeMs": 31119,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-190",
+      "timeMs": 31246,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-191",
+      "timeMs": 31373,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-192",
+      "timeMs": 31500,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-193",
+      "timeMs": 31627,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-194",
+      "timeMs": 31754,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-195",
+      "timeMs": 31881,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-197",
+      "timeMs": 32008,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-15-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-196",
+      "timeMs": 32008,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-15-0"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-198",
+      "timeMs": 32136,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-199",
+      "timeMs": 32263,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-200",
+      "timeMs": 32390,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-201",
+      "timeMs": 32517,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-202",
+      "timeMs": 32644,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-203",
+      "timeMs": 32771,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-204",
+      "timeMs": 32898,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-205",
+      "timeMs": 33025,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-15-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-206",
+      "timeMs": 33025,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-15-8"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-207",
+      "timeMs": 33153,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-208",
+      "timeMs": 33280,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-209",
+      "timeMs": 33407,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-210",
+      "timeMs": 33534,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 445
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-211",
+      "timeMs": 33661,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-212",
+      "timeMs": 33788,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "mumbai-midnight-pulse-expert-213",
+      "timeMs": 33915,
+      "lane": 3,
+      "type": "tap"
+    }
+  ]
+}

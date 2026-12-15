@@ -1,0 +1,739 @@
+{
+  "version": 1,
+  "songId": "berlin-quantum-pulse",
+  "difficulty": "normal",
+  "bpm": 132,
+  "scrollRate": 0.66,
+  "notes": [
+    {
+      "id": "berlin-quantum-pulse-normal-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-1",
+      "timeMs": 1955,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-2",
+      "timeMs": 2409,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-3",
+      "timeMs": 2864,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-4",
+      "timeMs": 3318,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-5",
+      "timeMs": 3545,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-6",
+      "timeMs": 3773,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-7",
+      "timeMs": 4000,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-8",
+      "timeMs": 4227,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-9",
+      "timeMs": 4455,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-10",
+      "timeMs": 4682,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-11",
+      "timeMs": 4909,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-12",
+      "timeMs": 5136,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-13",
+      "timeMs": 5591,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-14",
+      "timeMs": 6045,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-15",
+      "timeMs": 6500,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-16",
+      "timeMs": 6955,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-17",
+      "timeMs": 7182,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-18",
+      "timeMs": 7409,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-19",
+      "timeMs": 7636,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-20",
+      "timeMs": 7864,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-21",
+      "timeMs": 8091,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-22",
+      "timeMs": 8318,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-23",
+      "timeMs": 8545,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-24",
+      "timeMs": 8773,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-25",
+      "timeMs": 9227,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-26",
+      "timeMs": 9682,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-27",
+      "timeMs": 10136,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-28",
+      "timeMs": 10591,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-29",
+      "timeMs": 10818,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-30",
+      "timeMs": 11045,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-31",
+      "timeMs": 11273,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-32",
+      "timeMs": 11500,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-33",
+      "timeMs": 11727,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-34",
+      "timeMs": 11955,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-35",
+      "timeMs": 12182,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-36",
+      "timeMs": 12409,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-37",
+      "timeMs": 12864,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-38",
+      "timeMs": 13318,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-39",
+      "timeMs": 13773,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-40",
+      "timeMs": 14227,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-41",
+      "timeMs": 14455,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-42",
+      "timeMs": 14682,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-43",
+      "timeMs": 14909,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-44",
+      "timeMs": 15136,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-45",
+      "timeMs": 15364,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-46",
+      "timeMs": 15591,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-47",
+      "timeMs": 15818,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-48",
+      "timeMs": 16045,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-49",
+      "timeMs": 16500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-50",
+      "timeMs": 16955,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-51",
+      "timeMs": 17409,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-52",
+      "timeMs": 17864,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-53",
+      "timeMs": 18091,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-54",
+      "timeMs": 18318,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-55",
+      "timeMs": 18545,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-56",
+      "timeMs": 18773,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-57",
+      "timeMs": 19000,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-58",
+      "timeMs": 19227,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-59",
+      "timeMs": 19455,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-60",
+      "timeMs": 19682,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-61",
+      "timeMs": 20136,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-62",
+      "timeMs": 20591,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-63",
+      "timeMs": 21045,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-64",
+      "timeMs": 21500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-65",
+      "timeMs": 21727,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-66",
+      "timeMs": 21955,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-67",
+      "timeMs": 22182,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-68",
+      "timeMs": 22409,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-69",
+      "timeMs": 22636,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-70",
+      "timeMs": 22864,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-71",
+      "timeMs": 23091,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-72",
+      "timeMs": 23318,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-73",
+      "timeMs": 23773,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-74",
+      "timeMs": 24227,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-75",
+      "timeMs": 24682,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-76",
+      "timeMs": 25136,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-77",
+      "timeMs": 25364,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-78",
+      "timeMs": 25591,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-79",
+      "timeMs": 25818,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-80",
+      "timeMs": 26045,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-81",
+      "timeMs": 26273,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-82",
+      "timeMs": 26500,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-83",
+      "timeMs": 26727,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-84",
+      "timeMs": 26955,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-85",
+      "timeMs": 27409,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-86",
+      "timeMs": 27864,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-87",
+      "timeMs": 28318,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-88",
+      "timeMs": 28773,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-89",
+      "timeMs": 29000,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-90",
+      "timeMs": 29227,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-91",
+      "timeMs": 29455,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-92",
+      "timeMs": 29682,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-93",
+      "timeMs": 29909,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-94",
+      "timeMs": 30136,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-95",
+      "timeMs": 30364,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-96",
+      "timeMs": 30591,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-97",
+      "timeMs": 31045,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-98",
+      "timeMs": 31500,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-99",
+      "timeMs": 31955,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-100",
+      "timeMs": 32409,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-101",
+      "timeMs": 32636,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-102",
+      "timeMs": 32864,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-103",
+      "timeMs": 33091,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-104",
+      "timeMs": 33318,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-105",
+      "timeMs": 33545,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-106",
+      "timeMs": 33773,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-107",
+      "timeMs": 34000,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-108",
+      "timeMs": 34227,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-109",
+      "timeMs": 34682,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-110",
+      "timeMs": 35136,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-111",
+      "timeMs": 35591,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-112",
+      "timeMs": 36045,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-113",
+      "timeMs": 36273,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-114",
+      "timeMs": 36500,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-115",
+      "timeMs": 36727,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-116",
+      "timeMs": 36955,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-117",
+      "timeMs": 37182,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-118",
+      "timeMs": 37409,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-normal-119",
+      "timeMs": 37636,
+      "lane": 2,
+      "type": "tap"
+    }
+  ]
+}

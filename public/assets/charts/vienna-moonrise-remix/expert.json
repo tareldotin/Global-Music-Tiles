@@ -1,0 +1,1795 @@
+{
+  "version": 1,
+  "songId": "vienna-moonrise-remix",
+  "difficulty": "expert",
+  "bpm": 138,
+  "scrollRate": 0.98,
+  "notes": [
+    {
+      "id": "vienna-moonrise-remix-expert-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-1",
+      "timeMs": 1935,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-2",
+      "timeMs": 2370,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-3",
+      "timeMs": 2804,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-4",
+      "timeMs": 3239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-5",
+      "timeMs": 3457,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-6",
+      "timeMs": 3674,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-7",
+      "timeMs": 3891,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-8",
+      "timeMs": 4109,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-9",
+      "timeMs": 4326,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-10",
+      "timeMs": 4543,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-11",
+      "timeMs": 4761,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-12",
+      "timeMs": 4978,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-13",
+      "timeMs": 5413,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-14",
+      "timeMs": 5848,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-15",
+      "timeMs": 6283,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-16",
+      "timeMs": 6717,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-17",
+      "timeMs": 6935,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-18",
+      "timeMs": 7152,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-19",
+      "timeMs": 7370,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-20",
+      "timeMs": 7587,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-21",
+      "timeMs": 7804,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-22",
+      "timeMs": 8022,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-23",
+      "timeMs": 8239,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-24",
+      "timeMs": 8457,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-25",
+      "timeMs": 8457,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-26",
+      "timeMs": 8565,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-27",
+      "timeMs": 8674,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-28",
+      "timeMs": 8783,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-29",
+      "timeMs": 8891,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-30",
+      "timeMs": 9000,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-31",
+      "timeMs": 9109,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-32",
+      "timeMs": 9217,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-33",
+      "timeMs": 9326,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-34",
+      "timeMs": 9326,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-35",
+      "timeMs": 9435,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-36",
+      "timeMs": 9543,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-37",
+      "timeMs": 9652,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-38",
+      "timeMs": 9761,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-39",
+      "timeMs": 9870,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-40",
+      "timeMs": 9978,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-41",
+      "timeMs": 10087,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-43",
+      "timeMs": 10196,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-5-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-42",
+      "timeMs": 10196,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-5-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-44",
+      "timeMs": 10304,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-45",
+      "timeMs": 10413,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-46",
+      "timeMs": 10522,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-47",
+      "timeMs": 10630,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-48",
+      "timeMs": 10739,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-49",
+      "timeMs": 10848,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-50",
+      "timeMs": 10957,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-51",
+      "timeMs": 11065,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-5-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-52",
+      "timeMs": 11065,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-5-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-53",
+      "timeMs": 11174,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-54",
+      "timeMs": 11283,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-55",
+      "timeMs": 11391,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-56",
+      "timeMs": 11500,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-57",
+      "timeMs": 11609,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-58",
+      "timeMs": 11717,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-59",
+      "timeMs": 11826,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-60",
+      "timeMs": 11935,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-61",
+      "timeMs": 12043,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-62",
+      "timeMs": 12152,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-63",
+      "timeMs": 12261,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-64",
+      "timeMs": 12370,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-65",
+      "timeMs": 12478,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-66",
+      "timeMs": 12587,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-67",
+      "timeMs": 12696,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-68",
+      "timeMs": 12804,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-69",
+      "timeMs": 12804,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-70",
+      "timeMs": 12913,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-71",
+      "timeMs": 13022,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-72",
+      "timeMs": 13130,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-73",
+      "timeMs": 13239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-74",
+      "timeMs": 13348,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-75",
+      "timeMs": 13457,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-76",
+      "timeMs": 13565,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-77",
+      "timeMs": 13674,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-7-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-78",
+      "timeMs": 13674,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-7-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-79",
+      "timeMs": 13783,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-80",
+      "timeMs": 13891,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-81",
+      "timeMs": 14000,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-82",
+      "timeMs": 14109,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-83",
+      "timeMs": 14217,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-84",
+      "timeMs": 14326,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-85",
+      "timeMs": 14435,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-86",
+      "timeMs": 14543,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-7-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-87",
+      "timeMs": 14543,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-7-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-88",
+      "timeMs": 14652,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-89",
+      "timeMs": 14761,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-90",
+      "timeMs": 14870,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-91",
+      "timeMs": 14978,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-92",
+      "timeMs": 15087,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-93",
+      "timeMs": 15196,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-94",
+      "timeMs": 15304,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-95",
+      "timeMs": 15413,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-8-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-96",
+      "timeMs": 15413,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-8-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-97",
+      "timeMs": 15522,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-98",
+      "timeMs": 15630,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-99",
+      "timeMs": 15739,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-100",
+      "timeMs": 15848,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-101",
+      "timeMs": 15957,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-102",
+      "timeMs": 16065,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-103",
+      "timeMs": 16174,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-105",
+      "timeMs": 16283,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-104",
+      "timeMs": 16283,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-106",
+      "timeMs": 16391,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-107",
+      "timeMs": 16500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-108",
+      "timeMs": 16609,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-109",
+      "timeMs": 16717,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-110",
+      "timeMs": 16826,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-111",
+      "timeMs": 16935,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-112",
+      "timeMs": 17043,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-114",
+      "timeMs": 17152,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-9-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-113",
+      "timeMs": 17152,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-9-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-115",
+      "timeMs": 17261,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-116",
+      "timeMs": 17370,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-117",
+      "timeMs": 17478,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-118",
+      "timeMs": 17587,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-119",
+      "timeMs": 17696,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-120",
+      "timeMs": 17804,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-121",
+      "timeMs": 17913,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-122",
+      "timeMs": 18022,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-9-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-123",
+      "timeMs": 18022,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-9-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-124",
+      "timeMs": 18130,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-125",
+      "timeMs": 18239,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-126",
+      "timeMs": 18348,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-127",
+      "timeMs": 18457,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-128",
+      "timeMs": 18565,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-129",
+      "timeMs": 18674,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-130",
+      "timeMs": 18783,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-131",
+      "timeMs": 18891,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-10-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-132",
+      "timeMs": 18891,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-10-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-133",
+      "timeMs": 19000,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-134",
+      "timeMs": 19109,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-135",
+      "timeMs": 19217,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-136",
+      "timeMs": 19326,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-137",
+      "timeMs": 19435,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-138",
+      "timeMs": 19543,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-139",
+      "timeMs": 19652,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-140",
+      "timeMs": 19761,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-141",
+      "timeMs": 19761,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-142",
+      "timeMs": 19870,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-143",
+      "timeMs": 19978,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-144",
+      "timeMs": 20087,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-145",
+      "timeMs": 20196,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-146",
+      "timeMs": 20304,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-147",
+      "timeMs": 20413,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-148",
+      "timeMs": 20522,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-149",
+      "timeMs": 20630,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-11-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-150",
+      "timeMs": 20630,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-11-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-151",
+      "timeMs": 20739,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-152",
+      "timeMs": 20848,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-153",
+      "timeMs": 20957,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-154",
+      "timeMs": 21065,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-155",
+      "timeMs": 21174,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-156",
+      "timeMs": 21283,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-157",
+      "timeMs": 21391,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-158",
+      "timeMs": 21500,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-11-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-159",
+      "timeMs": 21500,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-11-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-160",
+      "timeMs": 21609,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-161",
+      "timeMs": 21717,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-162",
+      "timeMs": 21826,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-163",
+      "timeMs": 21935,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-164",
+      "timeMs": 22043,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-165",
+      "timeMs": 22152,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-166",
+      "timeMs": 22261,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-167",
+      "timeMs": 22370,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-168",
+      "timeMs": 22804,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-169",
+      "timeMs": 23239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-170",
+      "timeMs": 23674,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-171",
+      "timeMs": 24109,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-172",
+      "timeMs": 24326,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-173",
+      "timeMs": 24543,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-174",
+      "timeMs": 24761,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-175",
+      "timeMs": 24978,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-176",
+      "timeMs": 25196,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-177",
+      "timeMs": 25413,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-178",
+      "timeMs": 25630,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-179",
+      "timeMs": 25848,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-180",
+      "timeMs": 25848,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-181",
+      "timeMs": 25957,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-182",
+      "timeMs": 26065,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-183",
+      "timeMs": 26174,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-184",
+      "timeMs": 26283,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-185",
+      "timeMs": 26391,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-186",
+      "timeMs": 26500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-187",
+      "timeMs": 26609,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-188",
+      "timeMs": 26717,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-189",
+      "timeMs": 26717,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-190",
+      "timeMs": 26826,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-191",
+      "timeMs": 26935,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-192",
+      "timeMs": 27043,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-193",
+      "timeMs": 27152,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-194",
+      "timeMs": 27261,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-195",
+      "timeMs": 27370,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-196",
+      "timeMs": 27478,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-197",
+      "timeMs": 27587,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-15-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-198",
+      "timeMs": 27587,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-15-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-199",
+      "timeMs": 27696,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-200",
+      "timeMs": 27804,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-201",
+      "timeMs": 27913,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-202",
+      "timeMs": 28022,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-203",
+      "timeMs": 28130,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-204",
+      "timeMs": 28239,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-205",
+      "timeMs": 28348,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-206",
+      "timeMs": 28457,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-15-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-207",
+      "timeMs": 28457,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-15-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-208",
+      "timeMs": 28565,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-209",
+      "timeMs": 28674,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-210",
+      "timeMs": 28783,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-211",
+      "timeMs": 28891,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-212",
+      "timeMs": 29000,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-213",
+      "timeMs": 29109,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-214",
+      "timeMs": 29217,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-215",
+      "timeMs": 29326,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-16-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-216",
+      "timeMs": 29326,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-16-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-217",
+      "timeMs": 29435,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-218",
+      "timeMs": 29543,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-219",
+      "timeMs": 29652,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-220",
+      "timeMs": 29761,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-221",
+      "timeMs": 29870,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-222",
+      "timeMs": 29978,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-223",
+      "timeMs": 30087,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-224",
+      "timeMs": 30196,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-16-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-225",
+      "timeMs": 30196,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-16-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-226",
+      "timeMs": 30304,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-227",
+      "timeMs": 30413,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-228",
+      "timeMs": 30522,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-229",
+      "timeMs": 30630,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-230",
+      "timeMs": 30739,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-231",
+      "timeMs": 30848,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-232",
+      "timeMs": 30957,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-234",
+      "timeMs": 31065,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-17-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-233",
+      "timeMs": 31065,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-17-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-235",
+      "timeMs": 31174,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-236",
+      "timeMs": 31283,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-237",
+      "timeMs": 31391,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-238",
+      "timeMs": 31500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-239",
+      "timeMs": 31609,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-240",
+      "timeMs": 31717,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-241",
+      "timeMs": 31826,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-242",
+      "timeMs": 31935,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-17-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-243",
+      "timeMs": 31935,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-17-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-244",
+      "timeMs": 32043,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-245",
+      "timeMs": 32152,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-246",
+      "timeMs": 32261,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-247",
+      "timeMs": 32370,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-248",
+      "timeMs": 32478,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-249",
+      "timeMs": 32587,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-250",
+      "timeMs": 32696,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-251",
+      "timeMs": 32804,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-18-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-252",
+      "timeMs": 32804,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-18-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-253",
+      "timeMs": 32913,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-254",
+      "timeMs": 33022,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-255",
+      "timeMs": 33130,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-256",
+      "timeMs": 33239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-257",
+      "timeMs": 33348,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-258",
+      "timeMs": 33457,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-259",
+      "timeMs": 33565,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-260",
+      "timeMs": 33674,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-18-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-261",
+      "timeMs": 33674,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-18-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-262",
+      "timeMs": 33783,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-263",
+      "timeMs": 33891,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-264",
+      "timeMs": 34000,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-265",
+      "timeMs": 34109,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-266",
+      "timeMs": 34217,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-267",
+      "timeMs": 34326,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-268",
+      "timeMs": 34435,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-269",
+      "timeMs": 34543,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-19-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-270",
+      "timeMs": 34543,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-19-0"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-271",
+      "timeMs": 34652,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-272",
+      "timeMs": 34761,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-273",
+      "timeMs": 34870,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-274",
+      "timeMs": 34978,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-275",
+      "timeMs": 35087,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-276",
+      "timeMs": 35196,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-277",
+      "timeMs": 35304,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-278",
+      "timeMs": 35413,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-19-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-279",
+      "timeMs": 35413,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-19-8"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-280",
+      "timeMs": 35522,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-281",
+      "timeMs": 35630,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-282",
+      "timeMs": 35739,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-283",
+      "timeMs": 35848,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 380
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-284",
+      "timeMs": 35957,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-285",
+      "timeMs": 36065,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "vienna-moonrise-remix-expert-286",
+      "timeMs": 36174,
+      "lane": 2,
+      "type": "tap"
+    }
+  ]
+}

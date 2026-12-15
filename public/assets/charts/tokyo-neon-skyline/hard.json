@@ -1,0 +1,1162 @@
+{
+  "version": 1,
+  "songId": "tokyo-neon-skyline",
+  "difficulty": "hard",
+  "bpm": 128,
+  "scrollRate": 0.82,
+  "notes": [
+    {
+      "id": "tokyo-neon-skyline-hard-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-1",
+      "timeMs": 1969,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-2",
+      "timeMs": 2438,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-3",
+      "timeMs": 2906,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-4",
+      "timeMs": 3375,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-5",
+      "timeMs": 3609,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-6",
+      "timeMs": 3844,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-7",
+      "timeMs": 4078,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-8",
+      "timeMs": 4313,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-9",
+      "timeMs": 4547,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-10",
+      "timeMs": 4781,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 410
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-11",
+      "timeMs": 5016,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-12",
+      "timeMs": 5250,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-13",
+      "timeMs": 5719,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-14",
+      "timeMs": 6188,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-15",
+      "timeMs": 6656,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-16",
+      "timeMs": 7125,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-17",
+      "timeMs": 7359,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-18",
+      "timeMs": 7594,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-19",
+      "timeMs": 7828,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-20",
+      "timeMs": 8063,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-21",
+      "timeMs": 8297,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-22",
+      "timeMs": 8531,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 410
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-23",
+      "timeMs": 8766,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-24",
+      "timeMs": 9000,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-25",
+      "timeMs": 9000,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-26",
+      "timeMs": 9234,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-27",
+      "timeMs": 9469,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-28",
+      "timeMs": 9703,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-29",
+      "timeMs": 9938,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-30",
+      "timeMs": 9938,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-31",
+      "timeMs": 10172,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-32",
+      "timeMs": 10406,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-33",
+      "timeMs": 10641,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-34",
+      "timeMs": 10875,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-35",
+      "timeMs": 10992,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-36",
+      "timeMs": 11109,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-37",
+      "timeMs": 11227,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-38",
+      "timeMs": 11344,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-39",
+      "timeMs": 11461,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-40",
+      "timeMs": 11578,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-41",
+      "timeMs": 11695,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-42",
+      "timeMs": 11813,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-43",
+      "timeMs": 11930,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-44",
+      "timeMs": 12047,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-45",
+      "timeMs": 12164,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-46",
+      "timeMs": 12281,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 410
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-47",
+      "timeMs": 12398,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-48",
+      "timeMs": 12516,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-49",
+      "timeMs": 12633,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-50",
+      "timeMs": 12750,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-51",
+      "timeMs": 12984,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-52",
+      "timeMs": 13219,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-53",
+      "timeMs": 13453,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-54",
+      "timeMs": 13688,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-55",
+      "timeMs": 13688,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-56",
+      "timeMs": 13922,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-57",
+      "timeMs": 14156,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-58",
+      "timeMs": 14391,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-59",
+      "timeMs": 14625,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-60",
+      "timeMs": 14742,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-61",
+      "timeMs": 14859,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-62",
+      "timeMs": 14977,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-63",
+      "timeMs": 15094,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-64",
+      "timeMs": 15211,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-65",
+      "timeMs": 15328,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-66",
+      "timeMs": 15445,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-67",
+      "timeMs": 15563,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-68",
+      "timeMs": 15680,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-69",
+      "timeMs": 15797,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-70",
+      "timeMs": 15914,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-71",
+      "timeMs": 16031,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 410
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-72",
+      "timeMs": 16148,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-73",
+      "timeMs": 16266,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-74",
+      "timeMs": 16383,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-75",
+      "timeMs": 16500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-76",
+      "timeMs": 16734,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-77",
+      "timeMs": 16969,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-78",
+      "timeMs": 17203,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-79",
+      "timeMs": 17438,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-80",
+      "timeMs": 17438,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-81",
+      "timeMs": 17672,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-82",
+      "timeMs": 17906,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-83",
+      "timeMs": 18141,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-84",
+      "timeMs": 18375,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-85",
+      "timeMs": 18492,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-86",
+      "timeMs": 18609,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-87",
+      "timeMs": 18727,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-88",
+      "timeMs": 18844,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-89",
+      "timeMs": 18961,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-90",
+      "timeMs": 19078,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-91",
+      "timeMs": 19195,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-92",
+      "timeMs": 19313,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-93",
+      "timeMs": 19430,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-94",
+      "timeMs": 19547,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-95",
+      "timeMs": 19664,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-96",
+      "timeMs": 19781,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 410
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-97",
+      "timeMs": 19898,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-98",
+      "timeMs": 20016,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-99",
+      "timeMs": 20133,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-100",
+      "timeMs": 20250,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-101",
+      "timeMs": 20484,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-102",
+      "timeMs": 20719,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-103",
+      "timeMs": 20953,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-104",
+      "timeMs": 21188,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-105",
+      "timeMs": 21188,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-106",
+      "timeMs": 21422,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-107",
+      "timeMs": 21656,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-108",
+      "timeMs": 21891,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-109",
+      "timeMs": 22125,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-110",
+      "timeMs": 22242,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-111",
+      "timeMs": 22359,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-112",
+      "timeMs": 22477,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-113",
+      "timeMs": 22594,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-114",
+      "timeMs": 22711,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-115",
+      "timeMs": 22828,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-116",
+      "timeMs": 22945,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-117",
+      "timeMs": 23063,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-118",
+      "timeMs": 23180,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-119",
+      "timeMs": 23297,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-120",
+      "timeMs": 23414,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-121",
+      "timeMs": 23531,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 410
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-122",
+      "timeMs": 23648,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-123",
+      "timeMs": 23766,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-124",
+      "timeMs": 23883,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-125",
+      "timeMs": 24000,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-126",
+      "timeMs": 24469,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-127",
+      "timeMs": 24938,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-128",
+      "timeMs": 25406,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-129",
+      "timeMs": 25875,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-130",
+      "timeMs": 26109,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-131",
+      "timeMs": 26344,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-132",
+      "timeMs": 26578,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-133",
+      "timeMs": 26813,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-134",
+      "timeMs": 27047,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-135",
+      "timeMs": 27281,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 410
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-136",
+      "timeMs": 27516,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-137",
+      "timeMs": 27750,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-138",
+      "timeMs": 27750,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-139",
+      "timeMs": 27984,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-140",
+      "timeMs": 28219,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-141",
+      "timeMs": 28453,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-142",
+      "timeMs": 28688,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-143",
+      "timeMs": 28688,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-144",
+      "timeMs": 28922,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-145",
+      "timeMs": 29156,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-146",
+      "timeMs": 29391,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-147",
+      "timeMs": 29625,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-148",
+      "timeMs": 29742,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-149",
+      "timeMs": 29859,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-150",
+      "timeMs": 29977,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-151",
+      "timeMs": 30094,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-152",
+      "timeMs": 30211,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-153",
+      "timeMs": 30328,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-154",
+      "timeMs": 30445,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-155",
+      "timeMs": 30563,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-156",
+      "timeMs": 30680,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-157",
+      "timeMs": 30797,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-158",
+      "timeMs": 30914,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-159",
+      "timeMs": 31031,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 410
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-160",
+      "timeMs": 31148,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-161",
+      "timeMs": 31266,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-162",
+      "timeMs": 31383,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-163",
+      "timeMs": 31500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-164",
+      "timeMs": 31734,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-165",
+      "timeMs": 31969,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-166",
+      "timeMs": 32203,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-167",
+      "timeMs": 32438,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-16-8"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-168",
+      "timeMs": 32438,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-16-8"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-169",
+      "timeMs": 32672,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-170",
+      "timeMs": 32906,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-171",
+      "timeMs": 33141,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-172",
+      "timeMs": 33375,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-173",
+      "timeMs": 33492,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-174",
+      "timeMs": 33609,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-175",
+      "timeMs": 33727,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-176",
+      "timeMs": 33844,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-177",
+      "timeMs": 33961,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-178",
+      "timeMs": 34078,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-179",
+      "timeMs": 34195,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-180",
+      "timeMs": 34313,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-181",
+      "timeMs": 34430,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-182",
+      "timeMs": 34547,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-183",
+      "timeMs": 34664,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-184",
+      "timeMs": 34781,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 410
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-185",
+      "timeMs": 34898,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-186",
+      "timeMs": 35016,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "tokyo-neon-skyline-hard-187",
+      "timeMs": 35133,
+      "lane": 2,
+      "type": "tap"
+    }
+  ]
+}

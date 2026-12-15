@@ -1,0 +1,1787 @@
+{
+  "version": 1,
+  "songId": "berlin-quantum-pulse",
+  "difficulty": "expert",
+  "bpm": 132,
+  "scrollRate": 0.98,
+  "notes": [
+    {
+      "id": "berlin-quantum-pulse-expert-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-1",
+      "timeMs": 1955,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-2",
+      "timeMs": 2409,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-3",
+      "timeMs": 2864,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-4",
+      "timeMs": 3318,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-5",
+      "timeMs": 3545,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-6",
+      "timeMs": 3773,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-7",
+      "timeMs": 4000,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-8",
+      "timeMs": 4227,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-9",
+      "timeMs": 4455,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-10",
+      "timeMs": 4682,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-11",
+      "timeMs": 4909,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-12",
+      "timeMs": 5136,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-13",
+      "timeMs": 5591,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-14",
+      "timeMs": 6045,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-15",
+      "timeMs": 6500,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-16",
+      "timeMs": 6955,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-17",
+      "timeMs": 7182,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-18",
+      "timeMs": 7409,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-19",
+      "timeMs": 7636,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-20",
+      "timeMs": 7864,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-21",
+      "timeMs": 8091,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-22",
+      "timeMs": 8318,
+      "lane": 1,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-23",
+      "timeMs": 8545,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-24",
+      "timeMs": 8773,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-25",
+      "timeMs": 8773,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-26",
+      "timeMs": 8886,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-27",
+      "timeMs": 9000,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-28",
+      "timeMs": 9114,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-29",
+      "timeMs": 9227,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-30",
+      "timeMs": 9341,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-31",
+      "timeMs": 9455,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-32",
+      "timeMs": 9568,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-34",
+      "timeMs": 9682,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-33",
+      "timeMs": 9682,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-35",
+      "timeMs": 9795,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-36",
+      "timeMs": 9909,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-37",
+      "timeMs": 10023,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-38",
+      "timeMs": 10136,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-39",
+      "timeMs": 10250,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-40",
+      "timeMs": 10364,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-41",
+      "timeMs": 10477,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-43",
+      "timeMs": 10591,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-5-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-42",
+      "timeMs": 10591,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-5-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-44",
+      "timeMs": 10705,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-45",
+      "timeMs": 10818,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-46",
+      "timeMs": 10932,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-47",
+      "timeMs": 11045,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-48",
+      "timeMs": 11159,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-49",
+      "timeMs": 11273,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-50",
+      "timeMs": 11386,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-51",
+      "timeMs": 11500,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-5-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-52",
+      "timeMs": 11500,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-5-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-53",
+      "timeMs": 11614,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-54",
+      "timeMs": 11727,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-55",
+      "timeMs": 11841,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-56",
+      "timeMs": 11955,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-57",
+      "timeMs": 12068,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-58",
+      "timeMs": 12182,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-59",
+      "timeMs": 12295,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-60",
+      "timeMs": 12409,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-6-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-61",
+      "timeMs": 12409,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-6-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-62",
+      "timeMs": 12523,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-63",
+      "timeMs": 12636,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-64",
+      "timeMs": 12750,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-65",
+      "timeMs": 12864,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-66",
+      "timeMs": 12977,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-67",
+      "timeMs": 13091,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-68",
+      "timeMs": 13205,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-70",
+      "timeMs": 13318,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-69",
+      "timeMs": 13318,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-71",
+      "timeMs": 13432,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-72",
+      "timeMs": 13545,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-73",
+      "timeMs": 13659,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-74",
+      "timeMs": 13773,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-75",
+      "timeMs": 13886,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-76",
+      "timeMs": 14000,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-77",
+      "timeMs": 14114,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-79",
+      "timeMs": 14227,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-7-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-78",
+      "timeMs": 14227,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-7-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-80",
+      "timeMs": 14341,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-81",
+      "timeMs": 14455,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-82",
+      "timeMs": 14568,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-83",
+      "timeMs": 14682,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-84",
+      "timeMs": 14795,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-85",
+      "timeMs": 14909,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-86",
+      "timeMs": 15023,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-87",
+      "timeMs": 15136,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-7-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-88",
+      "timeMs": 15136,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-7-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-89",
+      "timeMs": 15250,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-90",
+      "timeMs": 15364,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-91",
+      "timeMs": 15477,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-92",
+      "timeMs": 15591,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-93",
+      "timeMs": 15705,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-94",
+      "timeMs": 15818,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-95",
+      "timeMs": 15932,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-96",
+      "timeMs": 16045,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-97",
+      "timeMs": 16159,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-98",
+      "timeMs": 16273,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-99",
+      "timeMs": 16386,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-100",
+      "timeMs": 16500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-101",
+      "timeMs": 16614,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-102",
+      "timeMs": 16727,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-103",
+      "timeMs": 16841,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-105",
+      "timeMs": 16955,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-104",
+      "timeMs": 16955,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-106",
+      "timeMs": 17068,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-107",
+      "timeMs": 17182,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-108",
+      "timeMs": 17295,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-109",
+      "timeMs": 17409,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-110",
+      "timeMs": 17523,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-111",
+      "timeMs": 17636,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-112",
+      "timeMs": 17750,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-114",
+      "timeMs": 17864,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-9-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-113",
+      "timeMs": 17864,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-9-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-115",
+      "timeMs": 17977,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-116",
+      "timeMs": 18091,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-117",
+      "timeMs": 18205,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-118",
+      "timeMs": 18318,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-119",
+      "timeMs": 18432,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-120",
+      "timeMs": 18545,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-121",
+      "timeMs": 18659,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-122",
+      "timeMs": 18773,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-9-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-123",
+      "timeMs": 18773,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-9-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-124",
+      "timeMs": 18886,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-125",
+      "timeMs": 19000,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-126",
+      "timeMs": 19114,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-127",
+      "timeMs": 19227,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-128",
+      "timeMs": 19341,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-129",
+      "timeMs": 19455,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-130",
+      "timeMs": 19568,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-131",
+      "timeMs": 19682,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-10-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-132",
+      "timeMs": 19682,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-10-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-133",
+      "timeMs": 19795,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-134",
+      "timeMs": 19909,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-135",
+      "timeMs": 20023,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-136",
+      "timeMs": 20136,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-137",
+      "timeMs": 20250,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-138",
+      "timeMs": 20364,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-139",
+      "timeMs": 20477,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-141",
+      "timeMs": 20591,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-140",
+      "timeMs": 20591,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-142",
+      "timeMs": 20705,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-143",
+      "timeMs": 20818,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-144",
+      "timeMs": 20932,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-145",
+      "timeMs": 21045,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-146",
+      "timeMs": 21159,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-147",
+      "timeMs": 21273,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-148",
+      "timeMs": 21386,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-150",
+      "timeMs": 21500,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-11-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-149",
+      "timeMs": 21500,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-11-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-151",
+      "timeMs": 21614,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-152",
+      "timeMs": 21727,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-153",
+      "timeMs": 21841,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-154",
+      "timeMs": 21955,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-155",
+      "timeMs": 22068,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-156",
+      "timeMs": 22182,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-157",
+      "timeMs": 22295,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-158",
+      "timeMs": 22409,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-11-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-159",
+      "timeMs": 22409,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-11-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-160",
+      "timeMs": 22523,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-161",
+      "timeMs": 22636,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-162",
+      "timeMs": 22750,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-163",
+      "timeMs": 22864,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-164",
+      "timeMs": 22977,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-165",
+      "timeMs": 23091,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-166",
+      "timeMs": 23205,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-167",
+      "timeMs": 23318,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-168",
+      "timeMs": 23773,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-169",
+      "timeMs": 24227,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-170",
+      "timeMs": 24682,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-171",
+      "timeMs": 25136,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-172",
+      "timeMs": 25364,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-173",
+      "timeMs": 25591,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-174",
+      "timeMs": 25818,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-175",
+      "timeMs": 26045,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-176",
+      "timeMs": 26273,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-177",
+      "timeMs": 26500,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-178",
+      "timeMs": 26727,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-179",
+      "timeMs": 26955,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-180",
+      "timeMs": 26955,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-14-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-181",
+      "timeMs": 27068,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-182",
+      "timeMs": 27182,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-183",
+      "timeMs": 27295,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-184",
+      "timeMs": 27409,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-185",
+      "timeMs": 27523,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-186",
+      "timeMs": 27636,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-187",
+      "timeMs": 27750,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-189",
+      "timeMs": 27864,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-188",
+      "timeMs": 27864,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-190",
+      "timeMs": 27977,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-191",
+      "timeMs": 28091,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-192",
+      "timeMs": 28205,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-193",
+      "timeMs": 28318,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-194",
+      "timeMs": 28432,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-195",
+      "timeMs": 28545,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-196",
+      "timeMs": 28659,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-198",
+      "timeMs": 28773,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-15-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-197",
+      "timeMs": 28773,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-15-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-199",
+      "timeMs": 28886,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-200",
+      "timeMs": 29000,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-201",
+      "timeMs": 29114,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-202",
+      "timeMs": 29227,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-203",
+      "timeMs": 29341,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-204",
+      "timeMs": 29455,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-205",
+      "timeMs": 29568,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-206",
+      "timeMs": 29682,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-15-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-207",
+      "timeMs": 29682,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-15-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-208",
+      "timeMs": 29795,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-209",
+      "timeMs": 29909,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-210",
+      "timeMs": 30023,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-211",
+      "timeMs": 30136,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-212",
+      "timeMs": 30250,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-213",
+      "timeMs": 30364,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-214",
+      "timeMs": 30477,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-215",
+      "timeMs": 30591,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-216",
+      "timeMs": 30705,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-217",
+      "timeMs": 30818,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-218",
+      "timeMs": 30932,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-219",
+      "timeMs": 31045,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-220",
+      "timeMs": 31159,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-221",
+      "timeMs": 31273,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-222",
+      "timeMs": 31386,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-224",
+      "timeMs": 31500,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-16-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-223",
+      "timeMs": 31500,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-16-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-225",
+      "timeMs": 31614,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-226",
+      "timeMs": 31727,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-227",
+      "timeMs": 31841,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-228",
+      "timeMs": 31955,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-229",
+      "timeMs": 32068,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-230",
+      "timeMs": 32182,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-231",
+      "timeMs": 32295,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-233",
+      "timeMs": 32409,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-17-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-232",
+      "timeMs": 32409,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-17-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-234",
+      "timeMs": 32523,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-235",
+      "timeMs": 32636,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-236",
+      "timeMs": 32750,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-237",
+      "timeMs": 32864,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-238",
+      "timeMs": 32977,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-239",
+      "timeMs": 33091,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-240",
+      "timeMs": 33205,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-241",
+      "timeMs": 33318,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-17-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-242",
+      "timeMs": 33318,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-17-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-243",
+      "timeMs": 33432,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-244",
+      "timeMs": 33545,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-245",
+      "timeMs": 33659,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-246",
+      "timeMs": 33773,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-247",
+      "timeMs": 33886,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-248",
+      "timeMs": 34000,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-249",
+      "timeMs": 34114,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-250",
+      "timeMs": 34227,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-18-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-251",
+      "timeMs": 34227,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-18-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-252",
+      "timeMs": 34341,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-253",
+      "timeMs": 34455,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-254",
+      "timeMs": 34568,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-255",
+      "timeMs": 34682,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-256",
+      "timeMs": 34795,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-257",
+      "timeMs": 34909,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-258",
+      "timeMs": 35023,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-260",
+      "timeMs": 35136,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-18-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-259",
+      "timeMs": 35136,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-18-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-261",
+      "timeMs": 35250,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-262",
+      "timeMs": 35364,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-263",
+      "timeMs": 35477,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-264",
+      "timeMs": 35591,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-265",
+      "timeMs": 35705,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-266",
+      "timeMs": 35818,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-267",
+      "timeMs": 35932,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-269",
+      "timeMs": 36045,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-19-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-268",
+      "timeMs": 36045,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-19-0"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-270",
+      "timeMs": 36159,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-271",
+      "timeMs": 36273,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-272",
+      "timeMs": 36386,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-273",
+      "timeMs": 36500,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-274",
+      "timeMs": 36614,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-275",
+      "timeMs": 36727,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-276",
+      "timeMs": 36841,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-277",
+      "timeMs": 36955,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-19-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-278",
+      "timeMs": 36955,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-19-8"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-279",
+      "timeMs": 37068,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-280",
+      "timeMs": 37182,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-281",
+      "timeMs": 37295,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-282",
+      "timeMs": 37409,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 398
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-283",
+      "timeMs": 37523,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-284",
+      "timeMs": 37636,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "berlin-quantum-pulse-expert-285",
+      "timeMs": 37750,
+      "lane": 3,
+      "type": "tap"
+    }
+  ]
+}

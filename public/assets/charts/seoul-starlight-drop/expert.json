@@ -1,0 +1,1787 @@
+{
+  "version": 1,
+  "songId": "seoul-starlight-drop",
+  "difficulty": "expert",
+  "bpm": 134,
+  "scrollRate": 0.98,
+  "notes": [
+    {
+      "id": "seoul-starlight-drop-expert-0",
+      "timeMs": 1500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-1",
+      "timeMs": 1948,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-2",
+      "timeMs": 2396,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-3",
+      "timeMs": 2843,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-4",
+      "timeMs": 3291,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-5",
+      "timeMs": 3515,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-6",
+      "timeMs": 3739,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-7",
+      "timeMs": 3963,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-8",
+      "timeMs": 4187,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-9",
+      "timeMs": 4410,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-10",
+      "timeMs": 4634,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-expert-11",
+      "timeMs": 4858,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-12",
+      "timeMs": 5082,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-13",
+      "timeMs": 5530,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-14",
+      "timeMs": 5978,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-15",
+      "timeMs": 6425,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-16",
+      "timeMs": 6873,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-17",
+      "timeMs": 7097,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-18",
+      "timeMs": 7321,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-19",
+      "timeMs": 7545,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-20",
+      "timeMs": 7769,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-21",
+      "timeMs": 7993,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-22",
+      "timeMs": 8216,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-expert-23",
+      "timeMs": 8440,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-24",
+      "timeMs": 8664,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-25",
+      "timeMs": 8664,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-4-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-26",
+      "timeMs": 8776,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-27",
+      "timeMs": 8888,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-28",
+      "timeMs": 9000,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-29",
+      "timeMs": 9112,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-30",
+      "timeMs": 9224,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-31",
+      "timeMs": 9336,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-32",
+      "timeMs": 9448,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-34",
+      "timeMs": 9560,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-33",
+      "timeMs": 9560,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-4-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-35",
+      "timeMs": 9672,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-36",
+      "timeMs": 9784,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-37",
+      "timeMs": 9896,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-38",
+      "timeMs": 10007,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-39",
+      "timeMs": 10119,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-40",
+      "timeMs": 10231,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-41",
+      "timeMs": 10343,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-42",
+      "timeMs": 10455,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-5-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-43",
+      "timeMs": 10455,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-5-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-44",
+      "timeMs": 10567,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-45",
+      "timeMs": 10679,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-46",
+      "timeMs": 10791,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-47",
+      "timeMs": 10903,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-48",
+      "timeMs": 11015,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-49",
+      "timeMs": 11127,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-50",
+      "timeMs": 11239,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-51",
+      "timeMs": 11351,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-5-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-52",
+      "timeMs": 11351,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-5-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-53",
+      "timeMs": 11463,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-54",
+      "timeMs": 11575,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-55",
+      "timeMs": 11687,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-56",
+      "timeMs": 11799,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-expert-57",
+      "timeMs": 11910,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-58",
+      "timeMs": 12022,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-59",
+      "timeMs": 12134,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-60",
+      "timeMs": 12246,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-6-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-61",
+      "timeMs": 12246,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-6-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-62",
+      "timeMs": 12358,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-63",
+      "timeMs": 12470,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-64",
+      "timeMs": 12582,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-65",
+      "timeMs": 12694,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-66",
+      "timeMs": 12806,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-67",
+      "timeMs": 12918,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-68",
+      "timeMs": 13030,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-69",
+      "timeMs": 13142,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-70",
+      "timeMs": 13142,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-6-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-71",
+      "timeMs": 13254,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-72",
+      "timeMs": 13366,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-73",
+      "timeMs": 13478,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-74",
+      "timeMs": 13590,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-75",
+      "timeMs": 13701,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-76",
+      "timeMs": 13813,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-77",
+      "timeMs": 13925,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-78",
+      "timeMs": 14037,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-7-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-79",
+      "timeMs": 14037,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-7-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-80",
+      "timeMs": 14149,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-81",
+      "timeMs": 14261,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-82",
+      "timeMs": 14373,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-83",
+      "timeMs": 14485,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-84",
+      "timeMs": 14597,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-85",
+      "timeMs": 14709,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-86",
+      "timeMs": 14821,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-87",
+      "timeMs": 14933,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-7-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-88",
+      "timeMs": 14933,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-7-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-89",
+      "timeMs": 15045,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-90",
+      "timeMs": 15157,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-91",
+      "timeMs": 15269,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-92",
+      "timeMs": 15381,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-expert-93",
+      "timeMs": 15493,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-94",
+      "timeMs": 15604,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-95",
+      "timeMs": 15716,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-96",
+      "timeMs": 15828,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-8-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-97",
+      "timeMs": 15828,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-8-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-98",
+      "timeMs": 15940,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-99",
+      "timeMs": 16052,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-100",
+      "timeMs": 16164,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-101",
+      "timeMs": 16276,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-102",
+      "timeMs": 16388,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-103",
+      "timeMs": 16500,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-104",
+      "timeMs": 16612,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-105",
+      "timeMs": 16724,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-106",
+      "timeMs": 16724,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-8-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-107",
+      "timeMs": 16836,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-108",
+      "timeMs": 16948,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-109",
+      "timeMs": 17060,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-110",
+      "timeMs": 17172,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-111",
+      "timeMs": 17284,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-112",
+      "timeMs": 17396,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-113",
+      "timeMs": 17507,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-114",
+      "timeMs": 17619,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-9-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-115",
+      "timeMs": 17619,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-9-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-116",
+      "timeMs": 17731,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-117",
+      "timeMs": 17843,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-118",
+      "timeMs": 17955,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-119",
+      "timeMs": 18067,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-120",
+      "timeMs": 18179,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-121",
+      "timeMs": 18291,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-122",
+      "timeMs": 18403,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-123",
+      "timeMs": 18515,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-9-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-124",
+      "timeMs": 18515,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-9-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-125",
+      "timeMs": 18627,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-126",
+      "timeMs": 18739,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-127",
+      "timeMs": 18851,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-128",
+      "timeMs": 18963,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-expert-129",
+      "timeMs": 19075,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-130",
+      "timeMs": 19187,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-131",
+      "timeMs": 19299,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-132",
+      "timeMs": 19410,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-10-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-133",
+      "timeMs": 19410,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-10-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-134",
+      "timeMs": 19522,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-135",
+      "timeMs": 19634,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-136",
+      "timeMs": 19746,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-137",
+      "timeMs": 19858,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-138",
+      "timeMs": 19970,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-139",
+      "timeMs": 20082,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-140",
+      "timeMs": 20194,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-141",
+      "timeMs": 20306,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-142",
+      "timeMs": 20306,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-10-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-143",
+      "timeMs": 20418,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-144",
+      "timeMs": 20530,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-145",
+      "timeMs": 20642,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-146",
+      "timeMs": 20754,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-147",
+      "timeMs": 20866,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-148",
+      "timeMs": 20978,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-149",
+      "timeMs": 21090,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-150",
+      "timeMs": 21201,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-11-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-151",
+      "timeMs": 21201,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-11-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-152",
+      "timeMs": 21313,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-153",
+      "timeMs": 21425,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-154",
+      "timeMs": 21537,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-155",
+      "timeMs": 21649,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-156",
+      "timeMs": 21761,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-157",
+      "timeMs": 21873,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-158",
+      "timeMs": 21985,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-159",
+      "timeMs": 22097,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-11-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-160",
+      "timeMs": 22097,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-11-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-161",
+      "timeMs": 22209,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-162",
+      "timeMs": 22321,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-163",
+      "timeMs": 22433,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-164",
+      "timeMs": 22545,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-expert-165",
+      "timeMs": 22657,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-166",
+      "timeMs": 22769,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-167",
+      "timeMs": 22881,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-168",
+      "timeMs": 22993,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-169",
+      "timeMs": 23440,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-170",
+      "timeMs": 23888,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-171",
+      "timeMs": 24336,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-172",
+      "timeMs": 24784,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-173",
+      "timeMs": 25007,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-174",
+      "timeMs": 25231,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-175",
+      "timeMs": 25455,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-176",
+      "timeMs": 25679,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-177",
+      "timeMs": 25903,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-178",
+      "timeMs": 26127,
+      "lane": 2,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-expert-179",
+      "timeMs": 26351,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-180",
+      "timeMs": 26575,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-181",
+      "timeMs": 26687,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-182",
+      "timeMs": 26799,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-183",
+      "timeMs": 26910,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-184",
+      "timeMs": 27022,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-185",
+      "timeMs": 27134,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-186",
+      "timeMs": 27246,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-187",
+      "timeMs": 27358,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-188",
+      "timeMs": 27470,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-189",
+      "timeMs": 27470,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-14-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-190",
+      "timeMs": 27582,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-191",
+      "timeMs": 27694,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-192",
+      "timeMs": 27806,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-193",
+      "timeMs": 27918,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-194",
+      "timeMs": 28030,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-195",
+      "timeMs": 28142,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-196",
+      "timeMs": 28254,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-197",
+      "timeMs": 28366,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-15-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-198",
+      "timeMs": 28366,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-15-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-199",
+      "timeMs": 28478,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-200",
+      "timeMs": 28590,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-201",
+      "timeMs": 28701,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-202",
+      "timeMs": 28813,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-203",
+      "timeMs": 28925,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-204",
+      "timeMs": 29037,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-205",
+      "timeMs": 29149,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-206",
+      "timeMs": 29261,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-15-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-207",
+      "timeMs": 29261,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-15-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-208",
+      "timeMs": 29373,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-209",
+      "timeMs": 29485,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-210",
+      "timeMs": 29597,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-211",
+      "timeMs": 29709,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-expert-212",
+      "timeMs": 29821,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-213",
+      "timeMs": 29933,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-214",
+      "timeMs": 30045,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-215",
+      "timeMs": 30157,
+      "lane": 1,
+      "type": "tap",
+      "chordGroup": "cg-16-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-216",
+      "timeMs": 30157,
+      "lane": 3,
+      "type": "tap",
+      "chordGroup": "cg-16-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-217",
+      "timeMs": 30269,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-218",
+      "timeMs": 30381,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-219",
+      "timeMs": 30493,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-220",
+      "timeMs": 30604,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-221",
+      "timeMs": 30716,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-222",
+      "timeMs": 30828,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-223",
+      "timeMs": 30940,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-225",
+      "timeMs": 31052,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-16-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-224",
+      "timeMs": 31052,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-16-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-226",
+      "timeMs": 31164,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-227",
+      "timeMs": 31276,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-228",
+      "timeMs": 31388,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-229",
+      "timeMs": 31500,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-230",
+      "timeMs": 31612,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-231",
+      "timeMs": 31724,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-232",
+      "timeMs": 31836,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-234",
+      "timeMs": 31948,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-17-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-233",
+      "timeMs": 31948,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-17-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-235",
+      "timeMs": 32060,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-236",
+      "timeMs": 32172,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-237",
+      "timeMs": 32284,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-238",
+      "timeMs": 32396,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-239",
+      "timeMs": 32507,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-240",
+      "timeMs": 32619,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-241",
+      "timeMs": 32731,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-242",
+      "timeMs": 32843,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-17-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-243",
+      "timeMs": 32843,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-17-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-244",
+      "timeMs": 32955,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-245",
+      "timeMs": 33067,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-246",
+      "timeMs": 33179,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-247",
+      "timeMs": 33291,
+      "lane": 3,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-expert-248",
+      "timeMs": 33403,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-249",
+      "timeMs": 33515,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-250",
+      "timeMs": 33627,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-251",
+      "timeMs": 33739,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-252",
+      "timeMs": 33851,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-253",
+      "timeMs": 33963,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-254",
+      "timeMs": 34075,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-255",
+      "timeMs": 34187,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-256",
+      "timeMs": 34299,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-257",
+      "timeMs": 34410,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-258",
+      "timeMs": 34522,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-259",
+      "timeMs": 34634,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-18-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-260",
+      "timeMs": 34634,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-18-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-261",
+      "timeMs": 34746,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-262",
+      "timeMs": 34858,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-263",
+      "timeMs": 34970,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-264",
+      "timeMs": 35082,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-265",
+      "timeMs": 35194,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-266",
+      "timeMs": 35306,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-267",
+      "timeMs": 35418,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-268",
+      "timeMs": 35530,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-19-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-269",
+      "timeMs": 35530,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-19-0"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-270",
+      "timeMs": 35642,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-271",
+      "timeMs": 35754,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-272",
+      "timeMs": 35866,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-273",
+      "timeMs": 35978,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-274",
+      "timeMs": 36090,
+      "lane": 2,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-275",
+      "timeMs": 36201,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-276",
+      "timeMs": 36313,
+      "lane": 3,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-277",
+      "timeMs": 36425,
+      "lane": 0,
+      "type": "tap",
+      "chordGroup": "cg-19-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-278",
+      "timeMs": 36425,
+      "lane": 2,
+      "type": "tap",
+      "chordGroup": "cg-19-8"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-279",
+      "timeMs": 36537,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-280",
+      "timeMs": 36649,
+      "lane": 0,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-281",
+      "timeMs": 36761,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-282",
+      "timeMs": 36873,
+      "lane": 0,
+      "type": "hold",
+      "durationMs": 392
+    },
+    {
+      "id": "seoul-starlight-drop-expert-283",
+      "timeMs": 36985,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-284",
+      "timeMs": 37097,
+      "lane": 1,
+      "type": "tap"
+    },
+    {
+      "id": "seoul-starlight-drop-expert-285",
+      "timeMs": 37209,
+      "lane": 2,
+      "type": "tap"
+    }
+  ]
+}
