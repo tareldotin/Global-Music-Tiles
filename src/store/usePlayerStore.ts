@@ -92,8 +92,16 @@ export const usePlayerStore = create<PlayerState>((set, get) => ({
       }
 
       const existingToday = storedDailies.find((d) => d.dateKey === todayKey);
-      const dailyChallenge = existingToday ?? createDailyChallengeForDate(STARTER_SONGS, todayKey);
-      if (!existingToday) {
+      const validDifficulty =
+        existingToday?.difficulty === 'easy' ||
+        existingToday?.difficulty === 'normal' ||
+        existingToday?.difficulty === 'hard' ||
+        existingToday?.difficulty === 'expert';
+      const dailyChallenge =
+        existingToday && validDifficulty
+          ? existingToday
+          : createDailyChallengeForDate(STARTER_SONGS, todayKey);
+      if (!existingToday || !validDifficulty) {
         await dbSaveDailyState(dailyChallenge);
       }
 

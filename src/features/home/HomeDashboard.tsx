@@ -133,7 +133,7 @@ export function HomeDashboard() {
               <div>
                 <h2 className="font-display text-lg font-bold text-white">{dailySong.title}</h2>
                 <p className="text-xs text-slate-300">
-                  {dailySong.country} · {daily.difficulty.toUpperCase()}
+                  {dailySong.country} · {(daily.difficulty ?? 'normal').toUpperCase()}
                 </p>
               </div>
             )}

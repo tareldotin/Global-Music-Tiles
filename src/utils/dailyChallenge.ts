@@ -26,7 +26,7 @@ export function createDailyChallengeForDate(
   const hash = hashString(dateKey);
   const song = safeSongs[hash % Math.max(1, safeSongs.length)];
   const difficulties: DifficultyKey[] = ['normal', 'hard', 'easy'];
-  const difficulty = difficulties[(hash >> 3) % difficulties.length];
+  const difficulty = difficulties[(hash >>> 3) % difficulties.length] ?? 'normal';
 
   const noteCount = song?.difficulties[difficulty]?.noteCount ?? 80;
   const refMax = estimateReferenceMaxScore(noteCount);

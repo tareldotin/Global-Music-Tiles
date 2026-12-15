@@ -31,10 +31,21 @@ describe('ScoreManager & Daily Challenge', () => {
     expect(summary.completed).toBe(true);
   });
 
-  it('produces deterministic daily challenge targets per calendar date', () => {
+  it('produces deterministic daily challenge targets with valid difficulty for every date', () => {
     const c1 = createDailyChallengeForDate(STARTER_SONGS, '2026-12-15');
     const c2 = createDailyChallengeForDate(STARTER_SONGS, '2026-12-15');
     expect(c1).toEqual(c2);
     expect(STARTER_SONGS.some((s) => s.id === c1.songId)).toBe(true);
+    expect(['easy', 'normal', 'hard', 'expert']).toContain(c1.difficulty);
+
+    for (let day = 0; day < 400; day++) {
+      const date = new Date(2026, 0, 1 + day);
+      const key = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(
+        date.getDate(),
+      ).padStart(2, '0')}`;
+      const challenge = createDailyChallengeForDate(STARTER_SONGS, key);
+      expect(['easy', 'normal', 'hard', 'expert']).toContain(challenge.difficulty);
+      expect(challenge.songId).toBeTruthy();
+    }
   });
 });

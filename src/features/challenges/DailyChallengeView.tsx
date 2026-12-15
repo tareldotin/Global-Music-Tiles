@@ -35,6 +35,7 @@ export function DailyChallengeView() {
   }, []);
 
   const song = songs.find((s) => s.id === daily.songId) ?? songs[0];
+  const dailyDifficulty = daily.difficulty ?? 'normal';
 
   const handleAccept = async () => {
     if (!song) return;
@@ -43,7 +44,7 @@ export function DailyChallengeView() {
     } catch {
       // Handled gracefully in scene
     }
-    startSession(song.id, daily.difficulty, true);
+    startSession(song.id, dailyDifficulty, true);
   };
 
   return (
@@ -76,9 +77,9 @@ export function DailyChallengeView() {
                 Challenge · {daily.dateKey}
               </span>
               <span
-                className={`rounded-md border px-2.5 py-1 text-xs font-bold uppercase ${DIFFICULTY_META[daily.difficulty].badgeClass}`}
+                className={`rounded-md border px-2.5 py-1 text-xs font-bold uppercase ${DIFFICULTY_META[dailyDifficulty].badgeClass}`}
               >
-                {daily.difficulty}
+                {dailyDifficulty}
               </span>
             </div>
 
